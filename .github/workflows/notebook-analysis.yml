@@ -56,3 +56,33 @@ jobs:
             --output milestone2_churn.executed.ipynb \
             --output-dir "$RUNNER_TEMP" \
             --ExecutePreprocessor.timeout=1800
+
+      - name: Execute Milestone 3 notebook
+        run: |
+          jupyter nbconvert \
+            --to notebook \
+            --execute notebook/milestone3_feature_experiments.ipynb \
+            --output milestone3_feature_experiments.executed.ipynb \
+            --output-dir "$RUNNER_TEMP" \
+            --ExecutePreprocessor.timeout=1800
+
+      - name: Execute Milestone 4 notebook
+        run: |
+          jupyter nbconvert \
+            --to notebook \
+            --execute notebook/milestone4_advanced_model_experiments.ipynb \
+            --output milestone4_advanced_model_experiments.executed.ipynb \
+            --output-dir "$RUNNER_TEMP" \
+            --ExecutePreprocessor.timeout=1800
+
+      - name: Upload notebook run artifacts
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: notebook-run-${{ github.run_id }}
+          path: |
+            ${{ runner.temp }}/*.executed.ipynb
+            results/*.csv
+            results/*.json
+          if-no-files-found: warn
+          retention-days: 30

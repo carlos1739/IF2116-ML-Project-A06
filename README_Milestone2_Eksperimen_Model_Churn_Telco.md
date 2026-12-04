@@ -47,6 +47,8 @@ Hasil eksperimen yang disertakan di folder [`results/`](results/) adalah:
 
 Notebook akan membuat atau memperbarui file tersebut saat dijalankan dari root repository. Hasil dapat berbeda jika konfigurasi atau versi pustaka berubah; gunakan artefak dari eksekusi yang sama saat mengutip angka dalam laporan.
 
+**Status run tersimpan:** CSV dan JSON yang saat ini ada berasal dari run terdahulu; JSON tersebut belum mencatat versi pustaka dan output tersimpan notebook telah dibersihkan agar tidak disalahartikan sebagai hasil terbaru. Setelah menjalankan ulang notebook, JSON akan menyertakan versi Python, NumPy, pandas, scikit-learn, dan SciPy bersama CSV hasil run tersebut.
+
 ## Catatan interpretasi
 
 - Kandidat Milestone 1 dijalankan tanpa tuning, sedangkan model tambahan menggunakan validasi bersarang. Perbedaan ini perlu disebut saat membandingkan hasil.

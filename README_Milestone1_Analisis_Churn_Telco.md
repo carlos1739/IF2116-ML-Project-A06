@@ -379,7 +379,7 @@ Jika PowerShell menolak aktivasi virtual environment, jalankan sesi PowerShell d
 
 ### Pemeriksaan otomatis saat push
 
-GitHub Actions menjalankan notebook Milestone 1 dan Milestone 2 dari awal setiap ada push atau pull request. Prosesnya memasang paket dari `requirement.txt`, menyiapkan dataset dari arsip di folder `data/`, lalu menjalankan semua sel kedua notebook. Jika ada sel yang gagal, pemeriksaan akan berstatus gagal. Hasil notebook eksekusi disimpan di runner dan tidak menimpa file notebook di repositori.
+GitHub Actions menjalankan notebook Milestone 1 sampai Milestone 4 dari awal setiap ada push atau pull request. Prosesnya memasang paket dari `requirement.txt`, menyiapkan dataset dari arsip di folder `data/`, lalu menjalankan semua sel setiap notebook. Jika ada sel yang gagal, pemeriksaan akan berstatus gagal. Notebook hasil eksekusi dan CSV/JSON dari run tersebut tersedia sebagai workflow artifact; file notebook dan hasil yang dilacak di repositori tidak ditimpa.
 
 Workflow ini menjalankan pemeriksaan CI, bukan deployment. GitHub menjalankannya setelah push; agar hasilnya wajib lolos sebelum perubahan digabungkan, aktifkan branch protection dan jadikan pemeriksaan **Run churn analysis** sebagai required status check.
 
