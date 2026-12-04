@@ -6,10 +6,10 @@ A — Random Forest (baseline),TenureGroup,0-12 bulan,4372,2074,184,0.088717,229
 A — Random Forest (baseline),TenureGroup,13-24 bulan,2048,588,134,0.227891,1460,455,0.311644
 A — Random Forest (baseline),TenureGroup,25-48 bulan,3188,650,240,0.369231,2538,525,0.206856
 A — Random Forest (baseline),TenureGroup,49-72 bulan,4478,426,328,0.769953,4052,148,0.036525
-B — HistGradientBoosting (tuned),Contract,Month-to-month,7750,3310,1338,0.40423,4440,1027,0.231306
+B — HistGradientBoosting (tuned),Contract,Month-to-month,7750,3310,1323,0.399698,4440,1002,0.225676
 B — HistGradientBoosting (tuned),Contract,One year,2946,332,332,1.0,2614,0,0.0
 B — HistGradientBoosting (tuned),Contract,Two year,3390,96,96,1.0,3294,0,0.0
-B — HistGradientBoosting (tuned),TenureGroup,0-12 bulan,4372,2074,581,0.280135,2298,677,0.294604
-B — HistGradientBoosting (tuned),TenureGroup,13-24 bulan,2048,588,323,0.54932,1460,186,0.127397
-B — HistGradientBoosting (tuned),TenureGroup,25-48 bulan,3188,650,457,0.703077,2538,147,0.05792
-B — HistGradientBoosting (tuned),TenureGroup,49-72 bulan,4478,426,405,0.950704,4052,17,0.004195
+B — HistGradientBoosting (tuned),TenureGroup,0-12 bulan,4372,2074,551,0.26567,2298,685,0.298085
+B — HistGradientBoosting (tuned),TenureGroup,13-24 bulan,2048,588,323,0.54932,1460,181,0.123973
+B — HistGradientBoosting (tuned),TenureGroup,25-48 bulan,3188,650,468,0.72,2538,125,0.049251
+B — HistGradientBoosting (tuned),TenureGroup,49-72 bulan,4478,426,409,0.960094,4052,11,0.002715

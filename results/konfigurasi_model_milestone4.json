@@ -50,10 +50,12 @@
   "tuned_hist_gradient_boosting": {
     "parameter_grid": {
       "model__max_iter": [
+        50,
         100,
         150
       ],
       "model__max_leaf_nodes": [
+        7,
         15,
         31
       ],
@@ -72,9 +74,9 @@
         "repeat": 1,
         "fold": 1,
         "model__learning_rate": 0.05,
-        "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.6533353379904526
+        "model__max_iter": 150,
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.6572457005212692
       },
       {
         "outer_split": 2,
@@ -82,17 +84,17 @@
         "fold": 2,
         "model__learning_rate": 0.05,
         "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.6630252990199362
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.6663000354240318
       },
       {
         "outer_split": 3,
         "repeat": 1,
         "fold": 3,
         "model__learning_rate": 0.05,
-        "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.6466781866276646
+        "model__max_iter": 150,
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.6508898763857226
       },
       {
         "outer_split": 4,
@@ -100,17 +102,17 @@
         "fold": 4,
         "model__learning_rate": 0.05,
         "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.665666846637777
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.6717309927631726
       },
       {
         "outer_split": 5,
         "repeat": 1,
         "fold": 5,
         "model__learning_rate": 0.05,
-        "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.6580675329402547
+        "model__max_iter": 150,
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.65862402764125
       },
       {
         "outer_split": 6,
@@ -118,8 +120,8 @@
         "fold": 1,
         "model__learning_rate": 0.05,
         "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.6523476318082514
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.6570765846210866
       },
       {
         "outer_split": 7,
@@ -127,8 +129,8 @@
         "fold": 2,
         "model__learning_rate": 0.05,
         "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.6476827113749298
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.6553719344304402
       },
       {
         "outer_split": 8,
@@ -136,17 +138,17 @@
         "fold": 3,
         "model__learning_rate": 0.05,
         "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.6678880289514315
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.6742125417113796
       },
       {
         "outer_split": 9,
         "repeat": 2,
         "fold": 4,
         "model__learning_rate": 0.05,
-        "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.6502539452758157
+        "model__max_iter": 150,
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.6570012603009973
       },
       {
         "outer_split": 10,
@@ -154,11 +156,15 @@
         "fold": 5,
         "model__learning_rate": 0.05,
         "model__max_iter": 100,
-        "model__max_leaf_nodes": 15,
-        "inner_best_pr_auc": 0.6642964104576476
+        "model__max_leaf_nodes": 7,
+        "inner_best_pr_auc": 0.6670376619307806
       }
     ],
     "class_weight_note": "HGB is run without explicit class weights for compatibility with the supported scikit-learn range; RF uses balanced_subsample."
+  },
+  "timing": {
+    "fit_seconds": "Random Forest: estimator.fit only; HistGradientBoosting: GridSearchCV refit_time_ for the selected pipeline",
+    "search_seconds": "GridSearchCV wall time including inner CV and final refit; overlaps with fit_seconds"
   },
   "library_versions": {
     "python": "3.11.9",

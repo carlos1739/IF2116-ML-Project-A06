@@ -1,4 +1,11 @@
 {
+  "library_versions": {
+    "python": "3.11.9",
+    "numpy": "1.26.4",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2",
+    "scipy": "1.17.1"
+  },
   "protokol_evaluasi": {
     "metode": "RepeatedStratifiedKFold 5-fold x 3 pengulangan",
     "seed": 42,
@@ -24,10 +31,11 @@
       "dual": "False",
       "fit_intercept": "True",
       "intercept_scaling": "1",
-      "l1_ratio": "0.0",
+      "l1_ratio": "None",
       "max_iter": "1000",
+      "multi_class": "'deprecated'",
       "n_jobs": "None",
-      "penalty": "'deprecated'",
+      "penalty": "'l2'",
       "random_state": "42",
       "solver": "'lbfgs'",
       "tol": "0.0001",
