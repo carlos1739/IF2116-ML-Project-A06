@@ -19,6 +19,8 @@ Membandingkan model tambahan dengan baseline dan kandidat Milestone 1 menggunaka
 
 Model Milestone 1—baseline mayoritas, Logistic Regression, KNN, Decision Tree, Random Forest, dan HistGradientBoosting—dijalankan ulang sebagai pembanding. Sel reproduksi memeriksa apakah rata-rata metriknya masih dalam toleransi 0,005 dari hasil acuan Milestone 1.
 
+**Batas evaluasi:** encoding, scaling, dan tuning dilakukan di dalam fold, tetapi batas `TenureGroup` berasal dari pola churn yang dilihat pada EDA seluruh dataset. Karena itu, hasil CV ini tetap eksploratif dan belum sepenuhnya bebas dari pengaruh pemilihan fitur berdasarkan target.
+
 ## Model tambahan dan hasil ringkas
 
 Notebook menjalankan dua eksperimen model tambahan:
@@ -26,7 +28,7 @@ Notebook menjalankan dua eksperimen model tambahan:
 - **LinearSVC**, dengan dan tanpa `class_weight='balanced'`. Keduanya menala `C` pada `[0.01, 0.1, 1, 10]` menggunakan nested cross-validation.
 - **Bernoulli Naive Bayes**, dengan `alpha` ditala pada `[0.1, 0.5, 1.0, 2.0]` menggunakan nested cross-validation.
 
-Parameter terbaik dicatat untuk setiap fold luar. Pada hasil yang tersimpan, Random Forest memiliki PR-AUC rata-rata tertinggi di antara model yang dibandingkan (0,663). LinearSVC balanced memperoleh recall tertinggi (0,803), dengan precision 0,511. Hasil ini menunjukkan trade-off antara menangkap lebih banyak pelanggan churn dan ketepatan prediksi; model tambahan tidak harus mengungguli kandidat Milestone 1 agar eksperimennya informatif.
+Parameter terbaik dicatat untuk setiap fold luar. Pada hasil run terbaru, Random Forest memiliki PR-AUC rata-rata tertinggi di antara model yang dibandingkan (0,6621; dibulatkan menjadi 0,662). LinearSVC balanced memperoleh Recall tertinggi (0,8027), dengan Precision 0,5105. Hasil ini menunjukkan trade-off antara menangkap lebih banyak pelanggan churn dan ketepatan prediksi; model tambahan tidak harus mengungguli kandidat Milestone 1 agar eksperimennya informatif.
 
 ## Menjalankan notebook
 
@@ -36,7 +38,7 @@ Ikuti petunjuk instalasi dan penyiapan Python pada [README Milestone 1](README_M
 jupyter lab
 ```
 
-Buka `notebook/milestone2_churn.ipynb` dan jalankan seluruh sel dari atas ke bawah. Notebook ini dapat memakai variabel `telco` jika sel-selnya dijalankan dalam kernel yang sama setelah Milestone 1, misalnya dengan menyalinnya ke notebook Milestone 1. Jika dijalankan sebagai notebook terpisah, notebook akan memuat dan membersihkan dataset sendiri bila file lokal belum tersedia; dibutuhkan koneksi internet.
+Buka `notebook/milestone2_churn.ipynb` dan jalankan seluruh sel dari atas ke bawah. Notebook biasanya dijalankan dengan kernel terpisah dari Milestone 1. Jika variabel `telco` tidak tersedia, notebook memuat dan membersihkan dataset sendiri; jika arsip lokal tidak ditemukan, dibutuhkan koneksi internet.
 
 ## Hasil dan artefak
 
@@ -45,9 +47,9 @@ Hasil eksperimen yang disertakan di folder [`results/`](results/) adalah:
 - [`perbandingan_model_milestone2.csv`](results/perbandingan_model_milestone2.csv) — tabel metrik rata-rata dan standar deviasi tiap model.
 - [`konfigurasi_eksperimen.json`](results/konfigurasi_eksperimen.json) — protokol evaluasi, konfigurasi model, dan parameter tuning terpilih.
 
-Notebook akan membuat atau memperbarui file tersebut saat dijalankan dari root repository. Hasil dapat berbeda jika konfigurasi atau versi pustaka berubah; gunakan artefak dari eksekusi yang sama saat mengutip angka dalam laporan.
+Notebook membuat atau memperbarui file tersebut di folder `results/` repositori, baik saat dijalankan dari root maupun dari folder `notebook/`. Hasil dapat berbeda jika konfigurasi atau versi pustaka berubah; gunakan artefak dari eksekusi yang sama saat mengutip angka dalam laporan.
 
-**Status run tersimpan:** CSV dan JSON yang saat ini ada berasal dari run terdahulu; JSON tersebut belum mencatat versi pustaka dan output tersimpan notebook telah dibersihkan agar tidak disalahartikan sebagai hasil terbaru. Setelah menjalankan ulang notebook, JSON akan menyertakan versi Python, NumPy, pandas, scikit-learn, dan SciPy bersama CSV hasil run tersebut.
+**Status run:** Notebook telah dijalankan ulang dari awal pada Python 3.11.9, NumPy 1.26.4, pandas 2.3.3, SciPy 1.17.1, dan scikit-learn 1.7.2. Versi tersebut dicatat di JSON, dan output notebook menyimpan hasil eksekusi ini. Cocokkan CSV, JSON, dan output notebook dari run yang sama saat mengutip hasil.
 
 ## Catatan interpretasi
 

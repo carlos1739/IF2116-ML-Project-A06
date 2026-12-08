@@ -34,11 +34,6 @@ jobs:
           python -m pip install --upgrade pip
           python -m pip install -r requirement.txt
 
-      - name: Prepare dataset
-        run: |
-          mkdir -p datasets
-          cp data/Churn_Customer_telco.zip datasets/Churn_Customer_telco.zip
-
       - name: Execute Milestone 1 notebook
         run: |
           jupyter nbconvert \

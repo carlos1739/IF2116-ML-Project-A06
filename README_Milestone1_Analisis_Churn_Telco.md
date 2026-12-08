@@ -324,7 +324,7 @@ Setelah EDA, kami menyiapkan fitur dan target untuk percobaan klasifikasi.
 
 ### 11.2 Fitur awal dan preprocessing
 
-`TenureGroup` membagi lama berlangganan ke beberapa rentang, sedangkan `TotalServices` menghitung banyaknya layanan yang digunakan. Keduanya dibuat tanpa melihat target. `gender` juga tetap kami sertakan. Memilih fitur berdasarkan hubungan dengan target sebelum validasi bisa membocorkan informasi ke evaluasi.
+`TotalServices` menghitung banyaknya layanan yang digunakan per pelanggan tanpa memakai target. Batas `TenureGroup` (0–12, 13–24, 25–48, dan 49–72 bulan) dipilih setelah melihat pola churn pada EDA yang mencakup seluruh dataset. Karena itu, hasil CV yang memakai fitur ini tetap bersifat eksploratif: pemilihan batas fitur belum dilakukan terpisah di dalam setiap training fold. `gender` disertakan pada CV akhir, tetapi sempat dihapus pada percobaan awal setelah melihat hasil EDA; hasil percobaan awal tersebut bukan evaluasi independen.
 
 Kolom kategori diubah dengan one-hot encoding, sementara fitur numerik distandardisasi. Kedua langkah ini ada di dalam `Pipeline`, sehingga encoder dan scaler hanya belajar dari data training pada masing-masing fold. Kategori yang tidak muncul di data training ditangani dengan `handle_unknown='ignore'`.
 
@@ -385,16 +385,15 @@ Workflow ini menjalankan pemeriksaan CI, bukan deployment. GitHub menjalankannya
 
 ### Lokasi dataset yang diharapkan notebook
 
-Notebook menggunakan folder kerja `datasets/`. Jika menjalankan tanpa mengunduh arsip, siapkan file seperti berikut:
+Notebook membaca arsip ZIP langsung dari `data/Churn_Customer_telco.zip`, baik saat dijalankan dari root repository maupun dari folder `notebook/`. CSV dibaca langsung dari dalam ZIP, sehingga tidak perlu membuat salinan atau mengekstrak dataset ke folder notebook. Jika arsip tidak ditemukan pada kedua lokasi tersebut, notebook mengunduhnya ke memori untuk mendukung eksekusi seperti di Google Colab; arsip itu tidak disimpan sebagai salinan.
 
 ```text
 analisis_telco/
-└── datasets/
-    ├── Churn_Customer_telco.zip
-    └── WA_Fn-UseC_-Telco-Customer-Churn.csv
+└── data/
+    └── Churn_Customer_telco.zip
 ```
 
-Kode akan mengekstrak CSV dari ZIP apabila CSV belum ada. Arsip versi repositori berada di `data/Churn_Customer_telco.zip`.
+Jika unduhan diperlukan, koneksi internet harus tersedia. Kesalahan unduhan akan ditampilkan dan tidak diganti dengan hasil kosong.
 
 ### Struktur repositori
 
@@ -404,14 +403,30 @@ analisis_telco/
 │   └── Churn_Customer_telco.zip
 ├── notebook/
 │   ├── milestone1_churn.ipynb
-│   └── milestone2_churn.ipynb
+│   ├── milestone2_churn.ipynb
+│   ├── milestone3_feature_experiments.ipynb
+│   └── milestone4_advanced_model_experiments.ipynb
+├── results/
+│   ├── analisis_error_milestone4.csv
+│   ├── konfigurasi_eksperimen.json
+│   ├── konfigurasi_fitur_milestone3.json
+│   ├── konfigurasi_model_milestone4.json
+│   ├── perbandingan_fitur_milestone3.csv
+│   ├── perbandingan_model_milestone2.csv
+│   ├── perbandingan_model_milestone4.csv
+│   ├── perbandingan_model_milestone4.png
+│   └── skor_fold_milestone4.csv
 ├── .github/
 │   └── workflows/
 │       └── notebook-analysis.yml
 ├── requirement.txt
+├── Machine_Learning_A06.xlsx
+├── laporan_milestone4.pdf
 ├── README.md
 ├── README_Milestone1_Analisis_Churn_Telco.md
-└── README_Milestone2_Eksperimen_Model_Churn_Telco.md
+├── README_Milestone2_Eksperimen_Model_Churn_Telco.md
+├── README_Milestone3.md
+└── README_Milestone4.md
 ```
 
 ---
@@ -426,7 +441,7 @@ analisis_telco/
 | Missing `TotalCharges` | 11 nilai; seluruhnya pada `tenure = 0`, diisi `0` |
 | Missing setelah pembersihan | 0 |
 | Dimensi data mentah | 7.043 × 21 |
-| Fitur turunan | `TenureGroup` dan `TotalServices`, dibuat tanpa target |
+| Fitur turunan | `TenureGroup` dipilih setelah melihat churn per kelompok pada EDA; `TotalServices` dihitung per pelanggan |
 | Preprocessing CV | One-hot encoding dan scaling berada dalam `Pipeline`, di-fit hanya pada training fold |
 | Evaluasi utama | Repeated stratified 5-fold CV, 3 pengulangan |
 | Metrik | Accuracy, Precision, Recall, F1, dan PR-AUC; mean dan standar deviasi |

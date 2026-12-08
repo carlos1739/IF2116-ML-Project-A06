@@ -4,7 +4,7 @@ Dokumen ini merangkum perbandingan model lanjutan pada [notebook/milestone4_adva
 
 ## Diagnosis model sebelumnya
 
-Milestone 2 mencatat Random Forest sebagai kandidat dengan PR-AUC tertinggi (0,6629) dan LinearSVC balanced sebagai kandidat dengan Recall tertinggi (0,8027). Milestone 3 kemudian menguji representasi fitur Random Forest; konfigurasi engineered memperoleh PR-AUC tertinggi secara nominal (0,6621), tetapi selisih terhadap fitur asli kecil dan tidak menunjukkan peningkatan yang meyakinkan.
+Milestone 2 mencatat Random Forest sebagai kandidat dengan PR-AUC tertinggi (0,6621) dan LinearSVC balanced sebagai kandidat dengan Recall tertinggi (0,8027). Milestone 3 kemudian menguji representasi fitur Random Forest; konfigurasi engineered memperoleh PR-AUC tertinggi secara nominal (0,6621), tetapi selisih terhadap fitur asli kecil dan tidak menunjukkan peningkatan yang meyakinkan.
 
 Keterbatasan yang menjadi dasar eksperimen ini:
 
@@ -22,13 +22,15 @@ Keterbatasan yang menjadi dasar eksperimen ini:
 
 Kedua model menggunakan dataset Telco yang sama, 21 fitur termasuk `TenureGroup` dan `TotalServices`, preprocessing `StandardScaler` dan `OneHotEncoder` di dalam pipeline, serta daftar fold luar yang sama. Evaluasi memakai `RepeatedStratifiedKFold` 5-fold × 2 pengulangan (10 outer splits). HistGradientBoosting dituning pada training fold dengan inner `StratifiedKFold` 3-fold dan `average_precision`; fold uji luar tidak dipakai memilih parameter. Grid mencakup sembilan kombinasi dan menambahkan kandidat yang lebih sederhana daripada kombinasi terpilih sebelumnya, tanpa mengubah batas train/test atau protokol tuning nested.
 
+**Batas evaluasi:** batas `TenureGroup` dipilih setelah EDA pada seluruh dataset melihat pola churn. Nested tuning menjaga pemilihan hyperparameter di dalam fold, tetapi tidak menghilangkan pengaruh keputusan fitur tersebut; hasil ini masih eksploratif.
+
 Metrik yang dilaporkan adalah Accuracy, Precision, Recall, F1-score, ROC-AUC, dan PR-AUC. PR-AUC menjadi metrik utama karena churn adalah kelas minoritas. Metrik berbasis kelas dihitung pada threshold 0,5 hanya sebagai deskripsi titik operasi; metrik itu bukan dasar pemilihan model karena bobot kelas kedua model berbeda.
 
 **Perbedaan konfigurasi kelas:** Random Forest menggunakan `balanced_subsample`, sedangkan HistGradientBoosting dijalankan tanpa bobot kelas eksplisit agar kode tetap kompatibel dengan rentang versi scikit-learn yang didukung proyek. Ini merupakan batas perbandingan yang perlu dipertimbangkan saat menilai Precision dan Recall.
 
 ## Status hasil dan interpretasi
 
-CSV, JSON, dan PDF yang saat ini tersimpan merekam eksekusi sebelumnya dengan grid empat kombinasi (`max_iter` 100/150 dan `max_leaf_nodes` 15/31). Notebook kini memperluas grid karena semua fold sebelumnya memilih kombinasi paling sederhana yang tersedia, serta memisahkan waktu fit model terpilih dari waktu pencarian GridSearchCV. Karena itu artefak tersimpan tersebut **bukan hasil dari kode notebook saat ini** dan tidak boleh dikutip sebagai hasil terbaru sampai notebook dijalankan ulang dan artefaknya diperbarui.
+Notebook dan artefak CSV/JSON telah diperbarui dari run terbaru dengan grid sembilan kombinasi (`max_iter` 50/100/150 dan `max_leaf_nodes` 7/15/31). HistGradientBoosting memperoleh PR-AUC rata-rata 0,6625 dan Random Forest 0,6615 pada 10 outer split; selisihnya kecil dan belum cukup untuk menyatakan model unggul secara meyakinkan. PDF Milestone 4 yang tersedia masih merupakan dokumen dari run sebelumnya dan belum diperbarui atau diverifikasi terhadap grid sembilan kombinasi, sehingga jangan gunakan PDF itu sebagai sumber hasil terbaru.
 
 Belum ada rekomendasi model atau threshold operasional. PR-AUC menjadi metrik utama untuk membandingkan kemampuan pemeringkatan; Precision, Recall, dan F1 pada threshold 0,5 hanya menggambarkan titik operasi di bawah konfigurasi kelas yang berbeda. Tetapkan biaya false positive/false negative dan kapasitas intervensi, pilih threshold pada data pengembangan, lalu evaluasi pilihan pada holdout independen. Hasil repeated-CV bersifat deskriptif dan bukan bukti generalisasi ke periode mendatang.
 

@@ -10,7 +10,7 @@ Mengukur apakah rekayasa fitur dan seleksi fitur mengubah performa kandidat Rand
 
 - Dataset Telco Customer Churn berisi 7.043 pelanggan dengan target churn biner.
 - Milestone 1 membuat `TenureGroup` dan `TotalServices`; identifier `customerID` tidak digunakan sebagai prediktor.
-- Milestone 2 membandingkan model dengan repeated stratified cross-validation. Random Forest memperoleh PR-AUC tertinggi pada tabel hasil tersimpan (0,6629), sedangkan LinearSVC balanced memiliki Recall tertinggi (0,8027). Hasil ini dipakai untuk memilih Random Forest sebagai kandidat tetap pada eksperimen fitur, bukan sebagai klaim model produksi.
+- Milestone 2 membandingkan model dengan repeated stratified cross-validation. Pada run terbaru, Random Forest memperoleh PR-AUC tertinggi (0,6621), sedangkan LinearSVC balanced memiliki Recall tertinggi (0,8027). Hasil ini dipakai untuk memilih Random Forest sebagai kandidat tetap pada eksperimen fitur, bukan sebagai klaim model produksi.
 - `tenure` dan `TotalCharges` memiliki korelasi yang perlu dipertimbangkan. Korelasi memberi konteks analisis, tetapi tidak sendirinya menentukan fitur yang dihapus.
 
 ## Karakteristik, perubahan, dan alasan fitur
@@ -39,6 +39,8 @@ Notebook juga melaporkan tipe, jumlah kategori, missing values, ringkasan distri
 
 Preprocessing dan selector dibungkus dalam `Pipeline`; pada konfigurasi C, pemilihan fitur di-fit ulang hanya pada data latih setiap fold. Ini mencegah informasi dari fold validasi memengaruhi pemilihan fitur.
 
+**Batas evaluasi:** batas `TenureGroup` diwarisi dari analisis EDA pada seluruh dataset, yang sudah melihat target churn. Walaupun preprocessing dan selector di-fit per fold, hasil A/B/C masih bersifat eksploratif; konfirmasi perlu menggunakan batas fitur yang ditetapkan hanya dari training fold atau holdout yang belum dilihat.
+
 **Catatan seleksi fitur:** preprocessing menghasilkan matriks dense (`sparse_threshold=0`), sedangkan `mutual_info_classif` memakai `discrete_features='auto'` secara default. Pada input dense, fitur one-hot dan fitur diskret lainnya ikut diperlakukan sebagai kontinu. Ini tidak menyebabkan kebocoran data, tetapi dapat memengaruhi estimasi mutual information dan kolom yang terpilih. Karena itu, hasil konfigurasi C masih bersifat eksploratif; konfirmasi dengan mask `discrete_features` yang sesuai sebelum menarik kesimpulan final.
 
 ## Hasil aktual
@@ -55,7 +57,7 @@ Angka ditulis sebagai mean ± standar deviasi dari 15 fold per konfigurasi. B me
 
 Pada C, fitur tertransformasi seperti `tenure`, `MonthlyCharges`, `TotalCharges`, kelompok tenure, kategori kontrak, internet, metode pembayaran, dan paperless billing kerap dipilih oleh selector. Ini merupakan sinyal asosiasi dalam dataset tersebut, bukan sebab-akibat atau bukti kepentingan pada pelanggan masa depan.
 
-**Catatan lingkungan run:** notebook dijalankan dengan Python 3.12, scikit-learn 1.5.2, pandas 2.2.3, NumPy 2.5.3, dan SciPy 1.14.1. NumPy yang tersedia tidak memenuhi batas `numpy<2.0` di `requirement.txt` dan memunculkan peringatan kompatibilitas SciPy. Notebook selesai tanpa error, tetapi jalankan ulang pada lingkungan yang dipasang dari `requirement.txt` sebelum memakai angka ini sebagai hasil final pengumpulan; versi paket dicatat pada JSON konfigurasi.
+**Catatan lingkungan run:** notebook telah dijalankan ulang tanpa error dengan Python 3.11.9, scikit-learn 1.7.2, pandas 2.3.3, NumPy 1.26.4, dan SciPy 1.17.1. Versi paket tersebut dicatat dalam JSON konfigurasi dan sesuai dengan batas dependensi pada `requirement.txt`.
 
 Hasil tabel dan visualisasi dapat direproduksi dengan menjalankan semua sel di notebook. CSV serta parameter konfigurasi hasil eksekusi disimpan di:
 
