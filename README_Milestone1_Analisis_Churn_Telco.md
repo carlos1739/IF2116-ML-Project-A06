@@ -2,9 +2,9 @@
 
 > Dalam proyek ini, kami mempelajari data pelanggan telekomunikasi untuk melihat pola yang berkaitan dengan churn. Kami memeriksa dan membersihkan data, melakukan EDA, membuat beberapa fitur, lalu membandingkan model klasifikasi awal. Hasilnya masih berupa eksperimen akademik, belum untuk digunakan langsung oleh perusahaan.
 
-Dokumen ini merangkum pekerjaan **Milestone 1**. Untuk eksperimen model lanjutan, lihat [Milestone 2: Eksperimen Model Churn Telco](README_Milestone2_Eksperimen_Model_Churn_Telco.md).
+Dokumen ini merangkum pekerjaan **Milestone 1**. Untuk eksperimen model lanjutan, lihat [Milestone 2: Eksperimen Model dan Validasi Churn Telco](README_Milestone2_Eksperimen_Model_Churn_Telco.md).
 
-[Buka notebook Milestone 1 di Google Colab](https://colab.research.google.com/github/carlos1739/analisis_telco/blob/master/notebook/milestone1_churn.ipynb)
+[Buka notebook Milestone 1 di Google Colab](https://colab.research.google.com/github/carlos1739/analisis_telco/blob/master/notebook/milestone1_churn_baseline.ipynb)
 
 ## Daftar Isi
 
@@ -43,7 +43,7 @@ Kami memakai dataset **Telco Customer Churn** untuk melihat pola pelanggan yang 
 | Sumber data | Kaggle - [Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn) |
 | Isi data | 7.043 pelanggan, 21 kolom |
 | Target | `Churn` (`Yes` / `No`) |
-| Notebook Milestone 1 | `notebook/milestone1_churn.ipynb` |
+| Notebook Milestone 1 | `notebook/milestone1_churn_baseline.ipynb` |
 | Dataset | `data/Churn_Customer_telco.zip` |
 | Model yang dibandingkan | Logistic Regression, KNN, Decision Tree, Random Forest, dan HistGradientBoosting |
 | Evaluasi utama | Repeated stratified 5-fold CV, 3 pengulangan |
@@ -359,7 +359,7 @@ Test set dari percobaan terdahulu sudah digunakan berulang kali, jadi hasilnya t
 
 ### Opsi A - Google Colab
 
-Buka [notebook Milestone 1 di Google Colab](https://colab.research.google.com/github/carlos1739/analisis_telco/blob/master/notebook/milestone1_churn.ipynb), lalu jalankan sel dari atas ke bawah. Notebook akan mencoba mengunduh arsip dataset dari repositori jika file belum tersedia, jadi Colab perlu terhubung ke internet.
+Buka [notebook Milestone 1 di Google Colab](https://colab.research.google.com/github/carlos1739/analisis_telco/blob/master/notebook/milestone1_churn_baseline.ipynb), lalu jalankan sel dari atas ke bawah. Notebook akan mencoba mengunduh arsip dataset dari repositori jika file belum tersedia, jadi Colab perlu terhubung ke internet.
 
 ### Opsi B - Lokal di Windows
 
@@ -373,7 +373,7 @@ python -m pip install -r requirement.txt
 jupyter lab
 ```
 
-Di JupyterLab, buka `notebook/milestone1_churn.ipynb` dan jalankan sel dari atas ke bawah. Beberapa sel awal berisi percobaan model yang memakai split test berulang, jadi hasilnya hanya untuk eksplorasi. Untuk membandingkan model dan mengutip hasil Milestone 1, gunakan tabel pada bagian **Validasi Eksperimen Milestone 1**.
+Di JupyterLab, buka `notebook/milestone1_churn_baseline.ipynb` dan jalankan sel dari atas ke bawah. Beberapa sel awal berisi percobaan model yang memakai split test berulang, jadi hasilnya hanya untuk eksplorasi. Untuk membandingkan model dan mengutip hasil Milestone 1, gunakan tabel pada bagian **Validasi Eksperimen Milestone 1**.
 
 Jika PowerShell menolak aktivasi virtual environment, jalankan sesi PowerShell dengan kebijakan yang mengizinkan skrip aktivasi untuk pengguna atau gunakan interpreter `.venv\Scripts\python.exe` secara langsung.
 
@@ -402,8 +402,8 @@ analisis_telco/
 ├── data/
 │   └── Churn_Customer_telco.zip
 ├── notebook/
-│   ├── milestone1_churn.ipynb
-│   ├── milestone2_churn.ipynb
+│   ├── milestone1_churn_baseline.ipynb
+│   ├── milestone2_model_experiments.ipynb
 │   ├── milestone3_feature_experiments.ipynb
 │   └── milestone4_advanced_model_experiments.ipynb
 ├── results/
@@ -425,8 +425,9 @@ analisis_telco/
 ├── README.md
 ├── README_Milestone1_Analisis_Churn_Telco.md
 ├── README_Milestone2_Eksperimen_Model_Churn_Telco.md
-├── README_Milestone3.md
-└── README_Milestone4.md
+├── README_Milestone3_Analisis_Eksperimen_Fitur_Churn_Telco.md
+├── README_Milestone4_Pengembangan_Model_Churn_Telco.md
+└── README_Milestone5_Evaluasi_Lanjutan_Analisis_Diagnostik.md
 ```
 
 ---

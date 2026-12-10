@@ -38,8 +38,8 @@ jobs:
         run: |
           jupyter nbconvert \
             --to notebook \
-            --execute notebook/milestone1_churn.ipynb \
-            --output milestone1_churn.executed.ipynb \
+            --execute notebook/milestone1_churn_baseline.ipynb \
+            --output milestone1_churn_baseline.executed.ipynb \
             --output-dir "$RUNNER_TEMP" \
             --ExecutePreprocessor.timeout=1800
 
@@ -47,8 +47,8 @@ jobs:
         run: |
           jupyter nbconvert \
             --to notebook \
-            --execute notebook/milestone2_churn.ipynb \
-            --output milestone2_churn.executed.ipynb \
+            --execute notebook/milestone2_model_experiments.ipynb \
+            --output milestone2_model_experiments.executed.ipynb \
             --output-dir "$RUNNER_TEMP" \
             --ExecutePreprocessor.timeout=1800
 

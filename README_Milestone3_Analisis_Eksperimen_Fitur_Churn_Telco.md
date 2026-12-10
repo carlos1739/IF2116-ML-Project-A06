@@ -1,6 +1,6 @@
 # Milestone 3: Analisis dan Eksperimen Fitur Churn Telco
 
-Dokumen ini merangkum eksperimen fitur Milestone 3 pada [notebook/milestone3_feature_experiments.ipynb](notebook/milestone3_feature_experiments.ipynb). Milestone ini melanjutkan analisis dataset dan hasil model dari [Milestone 1: Analisis Awal dan Baseline Churn Telco](README_Milestone1_Analisis_Churn_Telco.md) dan [Milestone 2: Eksperimen Model dan Validasi Churn Telco](README_Milestone2_Eksperimen_Model_Churn_Telco.md).
+Dokumen ini merangkum eksperimen fitur Milestone 3 pada [notebook/milestone3_feature_experiments.ipynb](notebook/milestone3_feature_experiments.ipynb). Milestone ini melanjutkan analisis dataset dan hasil model dari [Milestone 1: Analisis Awal dan Baseline Prediksi Churn Telco](README_Milestone1_Analisis_Churn_Telco.md) dan [Milestone 2: Eksperimen Model dan Validasi Churn Telco](README_Milestone2_Eksperimen_Model_Churn_Telco.md).
 
 ## Tujuan
 

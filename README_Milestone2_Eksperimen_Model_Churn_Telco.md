@@ -1,6 +1,6 @@
 # Milestone 2: Eksperimen Model dan Validasi Churn Telco
 
-Dokumen ini menjelaskan eksperimen lanjutan pada [`notebook/milestone2_churn.ipynb`](notebook/milestone2_churn.ipynb). Untuk latar belakang proyek, pembersihan data, EDA, dan hasil awal, lihat [Milestone 1: Analisis Awal dan Baseline Churn Telco](README_Milestone1_Analisis_Churn_Telco.md) dan [`notebook/milestone1_churn.ipynb`](notebook/milestone1_churn.ipynb).
+Dokumen ini menjelaskan eksperimen lanjutan pada [`notebook/milestone2_model_experiments.ipynb`](notebook/milestone2_model_experiments.ipynb). Untuk latar belakang proyek, pembersihan data, EDA, dan hasil awal, lihat [Milestone 1: Analisis Awal dan Baseline Prediksi Churn Telco](README_Milestone1_Analisis_Churn_Telco.md) dan [`notebook/milestone1_churn_baseline.ipynb`](notebook/milestone1_churn_baseline.ipynb).
 
 ## Tujuan
 
@@ -38,7 +38,7 @@ Ikuti petunjuk instalasi dan penyiapan Python pada [README Milestone 1](README_M
 jupyter lab
 ```
 
-Buka `notebook/milestone2_churn.ipynb` dan jalankan seluruh sel dari atas ke bawah. Notebook biasanya dijalankan dengan kernel terpisah dari Milestone 1. Jika variabel `telco` tidak tersedia, notebook memuat dan membersihkan dataset sendiri; jika arsip lokal tidak ditemukan, dibutuhkan koneksi internet.
+Buka `notebook/milestone2_model_experiments.ipynb` dan jalankan seluruh sel dari atas ke bawah. Notebook biasanya dijalankan dengan kernel terpisah dari Milestone 1. Jika variabel `telco` tidak tersedia, notebook memuat dan membersihkan dataset sendiri; jika arsip lokal tidak ditemukan, dibutuhkan koneksi internet.
 
 ## Hasil dan artefak
 
