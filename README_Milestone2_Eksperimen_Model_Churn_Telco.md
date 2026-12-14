@@ -54,6 +54,6 @@ Notebook membuat atau memperbarui file tersebut di folder `results/` repositori,
 ## Catatan interpretasi
 
 - Kandidat Milestone 1 dijalankan tanpa tuning, sedangkan model tambahan menggunakan validasi bersarang. Perbedaan ini perlu disebut saat membandingkan hasil.
-- PR-AUC menjadi metrik utama karena kelas churn lebih sedikit. Recall dan Precision melengkapi penilaian pada threshold 0,5.
+- PR-AUC menjadi metrik utama karena kelas churn lebih sedikit. Recall dan Precision melengkapi penilaian pada titik operasi bawaan setiap model. Untuk model berbasis probabilitas, titik operasi default umumnya setara dengan threshold 0,5; `LinearSVC` memakai batas `decision_function` sebesar 0, bukan threshold probabilitas 0,5.
 - Fold pada repeated cross-validation saling berkaitan. Standar deviasi antar-fold bukan interval kepercayaan, dan selisih kecil tidak cukup untuk menyatakan satu model unggul.
 - Laporkan hasil apa adanya, termasuk jika model tambahan tidak mengungguli baseline atau kandidat sebelumnya. Evaluasi ini belum membuktikan generalisasi ke periode baru atau kesiapan operasional.

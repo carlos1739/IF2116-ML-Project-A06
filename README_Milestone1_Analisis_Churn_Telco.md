@@ -10,9 +10,9 @@ Dokumen ini merangkum pekerjaan **Milestone 1**. Untuk eksperimen model lanjutan
 
 1. [Project Overview](#1-project-overview)
 2. [Dataset dan Data Dictionary](#8-dataset-dan-data-dictionary)
-3. [Cleaning Data](#9-bagian-1--cleaning-data)
-4. [EDA](#10-bagian-2--eda)
-5. [Feature Engineering dan Eksperimen Model](#11-bagian-3--engineer-feature-engineering-dan-eksperimen-model)
+3. [Cleaning Data](#9-bagian-1---cleaning-data)
+4. [EDA](#10-bagian-2---eda)
+5. [Feature Engineering dan Eksperimen Model](#11-bagian-3---engineer-feature-engineering-dan-eksperimen-model)
 6. [Menjalankan Notebook](#12-menjalankan-notebook)
 7. [Validasi dan Rencana Evaluasi](#13-validation-dan-rencana-evaluasi)
 8. [Kesimpulan dan Rekomendasi](#14-kesimpulan-dan-rekomendasi)
