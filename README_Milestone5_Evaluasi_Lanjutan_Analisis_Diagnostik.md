@@ -62,6 +62,8 @@ Angka di bawah dihitung pada split test diagnostik dan threshold 0,5. FNR adalah
 
 Pada split ini, kesalahan FN tersebar tidak merata. FNR tinggi tampak pada kontrak satu/dua tahun, tenure 25 bulan ke atas, serta pelanggan tanpa layanan internet. Jumlah churn aktual pada kontrak dua tahun (10) dan kategori tanpa internet (30) lebih kecil; pola tersebut adalah sinyal untuk diteliti, bukan kesimpulan bahwa atribut itu menyebabkan model gagal.
 
+**Penjelasan global fitur (permutation importance):** satu kolom diacak bergantian pada data test, lalu perubahan PR-AUC dirata-ratakan dari 10 pengacakan. Tiga penurunan terbesar pada run notebook adalah `Contract` (0,1417), `tenure` (0,1275), dan `InternetService` (0,0874). Nilai ini menunjukkan ketergantungan prediksi model pada fitur di data diagnostik ini, bukan pengaruh sebab-akibat. Fitur berkorelasi dapat saling menggantikan; hasil ini tidak digunakan untuk memilih fitur atau model.
+
 ### 3. Sensitivitas threshold
 
 | Threshold | Accuracy | Precision | Recall | F1 | Prediksi churn | FP | FN |
@@ -117,7 +119,7 @@ Pada noise 20%, PR-AUC turun 0,0087 dan ROC-AUC turun 0,0071 dibanding kondisi t
 | Recall | 0,5161 | 0,0295 |
 | F1 | 0,5858 | 0,0231 |
 
-Std tersebut bersifat deskriptif, bukan interval kepercayaan: split memakai dataset yang sama dan saling tumpang tindih. PR-AUC antar split berkisar dari 0,6546 sampai 0,6979.
+SD dihitung dengan `ddof=1`. Nilainya bersifat deskriptif, bukan interval kepercayaan: split memakai dataset yang sama dan saling tumpang tindih. PR-AUC antar split berkisar dari 0,6546 sampai 0,6979.
 
 ## Kesimpulan dan arah M6
 
@@ -138,3 +140,5 @@ Std tersebut bersifat deskriptif, bukan interval kepercayaan: split memakai data
 ## Menjalankan notebook
 
 Pasang dependensi dari `requirement.txt`, jalankan JupyterLab dari root repository, buka [notebook/milestone5_diagnostic_analysis.ipynb](notebook/milestone5_diagnostic_analysis.ipynb), lalu jalankan semua sel dari atas ke bawah. Dataset dibaca langsung dari `data/Churn_Customer_telco.zip`; notebook menampilkan tabel dan visualisasi secara inline.
+
+**Catatan reproduksibilitas:** verifikasi notebook pada sesi ini memakai Python 3.11.9, NumPy 2.4.6, pandas 3.0.6, dan scikit-learn 1.9.1; versi NumPy, pandas, dan scikit-learn tersebut berada di luar rentang yang dideklarasikan di `requirement.txt`. Jalankan ulang dengan versi yang sesuai sebelum mengutip angka hasil untuk pengumpulan.
