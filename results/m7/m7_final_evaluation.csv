@@ -1,0 +1,2 @@
+split,threshold_deskriptif,n_train,n_test,Accuracy,Precision,Recall,F1,ROC-AUC,PR-AUC,TN,FP,FN,TP,diagnostic_fit_seconds
+"stratified 75/25; seed 42 (diagnostik, bukan holdout independen)",0.5,5282,1761,0.8001135718341851,0.6610644257703081,0.5053533190578159,0.5728155339805825,0.848005454262632,0.6552195189713634,1173,121,231,236,1.8297509999993053

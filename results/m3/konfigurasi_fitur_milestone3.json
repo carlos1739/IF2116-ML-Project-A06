@@ -32,7 +32,7 @@
     "fit_location": "inside each training fold pipeline"
   },
   "feature_configurations": {
-    "A — Original": [
+    "A - Original": [
       "gender",
       "SeniorCitizen",
       "Partner",
@@ -53,7 +53,7 @@
       "MonthlyCharges",
       "TotalCharges"
     ],
-    "B — Engineered": [
+    "B - Engineered": [
       "gender",
       "SeniorCitizen",
       "Partner",
@@ -76,7 +76,7 @@
       "TenureGroup",
       "TotalServices"
     ],
-    "C — Engineered + Selected": "Engineered features then select 20 transformed features per training fold"
+    "C - Engineered + Selected": "Engineered features then select 20 transformed features per training fold"
   },
-  "results_csv": "results/perbandingan_fitur_milestone3.csv"
+  "results_csv": "results/m3/perbandingan_fitur_milestone3.csv"
 }

@@ -1,0 +1,7 @@
+Pertimbangan,Bukti hasil,Alasan
+Performa ranking,Outer-CV PR-AUC 0.6628 ± 0.0204,Metrik utama sesuai kelas churn yang minoritas; hasil berasal dari outer fold yang tidak dipakai untuk tuning fold tersebut.
+Stabilitas,Dipilih inner CV pada 6/10 outer fold; SD PR-AUC 0.0204,"Frekuensi pemilihan dan variasi skor dibaca bersama, bukan dianggap sebagai jaminan generalisasi."
+Kompleksitas,150 iterasi; max_leaf_nodes=7; learning_rate=0.05,Konfigurasi dan jumlah komponen model tercatat supaya kompleksitas dapat dibandingkan.
+Efisiensi komputasi,Refit outer CV rata-rata 1.150 detik; pencarian rata-rata 33.517 detik.,Waktu pencarian dan waktu refit dicatat terpisah; keduanya tidak dijumlahkan karena refit termasuk dalam pencarian.
+Kesesuaian tujuan proyek,Memprediksi pelanggan berisiko churn dengan PR-AUC sebagai metrik utama.,Model final adalah hasil aturan seleksi yang dinyatakan di awal; threshold operasional belum ditetapkan tanpa biaya FP/FN dan kapasitas retensi.
+Keterbatasan,Satu snapshot data; fold repeated CV saling terkait; data telah dipakai pada milestone sebelumnya.,"Hasil adalah estimasi internal eksploratif, bukan holdout independen atau bukti dampak bisnis."

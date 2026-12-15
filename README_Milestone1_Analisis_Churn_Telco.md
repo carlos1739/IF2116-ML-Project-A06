@@ -405,29 +405,32 @@ analisis_telco/
 │   ├── milestone1_churn_baseline.ipynb
 │   ├── milestone2_model_experiments.ipynb
 │   ├── milestone3_feature_experiments.ipynb
-│   └── milestone4_advanced_model_experiments.ipynb
+│   ├── milestone4_advanced_model_experiments.ipynb
+│   ├── milestone5_diagnostic_analysis.ipynb
+│   ├── milestone6_hyperparameter_tuning.ipynb
+│   └── milestone7_project_finalization.ipynb
 ├── results/
-│   ├── analisis_error_milestone4.csv
-│   ├── konfigurasi_eksperimen.json
-│   ├── konfigurasi_fitur_milestone3.json
-│   ├── konfigurasi_model_milestone4.json
-│   ├── perbandingan_fitur_milestone3.csv
-│   ├── perbandingan_model_milestone2.csv
-│   ├── perbandingan_model_milestone4.csv
-│   ├── perbandingan_model_milestone4.png
-│   └── skor_fold_milestone4.csv
+│   ├── m1/
+│   ├── m2/
+│   ├── m3/
+│   ├── m4/
+│   ├── m5/
+│   ├── m6/
+│   └── m7/
 ├── .github/
 │   └── workflows/
 │       └── notebook-analysis.yml
 ├── requirement.txt
 ├── Machine_Learning_A06.xlsx
-├── laporan_milestone4.pdf
 ├── README.md
 ├── README_Milestone1_Analisis_Churn_Telco.md
 ├── README_Milestone2_Eksperimen_Model_Churn_Telco.md
 ├── README_Milestone3_Analisis_Eksperimen_Fitur_Churn_Telco.md
 ├── README_Milestone4_Pengembangan_Model_Churn_Telco.md
-└── README_Milestone5_Evaluasi_Lanjutan_Analisis_Diagnostik.md
+├── README_Milestone5_Evaluasi_Lanjutan_Analisis_Diagnostik.md
+├── README_Milestone6_Tuning_dan_Model_Selection.md
+├── README_Milestone7_Project_Finalization.md
+└── Draf_Presentasi_Final.md
 ```
 
 ---

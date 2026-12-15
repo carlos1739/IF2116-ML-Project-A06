@@ -17,7 +17,7 @@ Membandingkan model tambahan dengan baseline dan kandidat Milestone 1 menggunaka
 | Metrik | Accuracy, Precision, Recall, F1, dan PR-AUC |
 | Tuning model tambahan | `GridSearchCV` 3-fold dijalankan di dalam setiap fold luar dan memakai `average_precision` |
 
-Model Milestone 1—baseline mayoritas, Logistic Regression, KNN, Decision Tree, Random Forest, dan HistGradientBoosting—dijalankan ulang sebagai pembanding. Sel reproduksi memeriksa apakah rata-rata metriknya masih dalam toleransi 0,005 dari hasil acuan Milestone 1.
+Model Milestone 1-baseline mayoritas, Logistic Regression, KNN, Decision Tree, Random Forest, dan HistGradientBoosting-dijalankan ulang sebagai pembanding. Sel reproduksi memeriksa apakah rata-rata metriknya masih dalam toleransi 0,005 dari hasil acuan Milestone 1.
 
 **Batas evaluasi:** encoding, scaling, dan tuning dilakukan di dalam fold, tetapi batas `TenureGroup` berasal dari pola churn yang dilihat pada EDA seluruh dataset. Karena itu, hasil CV ini tetap eksploratif dan belum sepenuhnya bebas dari pengaruh pemilihan fitur berdasarkan target.
 
@@ -42,12 +42,12 @@ Buka `notebook/milestone2_model_experiments.ipynb` dan jalankan seluruh sel dari
 
 ## Hasil dan artefak
 
-Hasil eksperimen yang disertakan di folder [`results/`](results/) adalah:
+Hasil eksperimen yang disertakan di folder [`results/m2/`](results/m2/) adalah:
 
-- [`perbandingan_model_milestone2.csv`](results/perbandingan_model_milestone2.csv) — tabel metrik rata-rata dan standar deviasi tiap model.
-- [`konfigurasi_eksperimen.json`](results/konfigurasi_eksperimen.json) — protokol evaluasi, konfigurasi model, dan parameter tuning terpilih.
+- [`perbandingan_model_milestone2.csv`](results/m2/perbandingan_model_milestone2.csv) - tabel metrik rata-rata dan standar deviasi tiap model.
+- [`konfigurasi_eksperimen.json`](results/m2/konfigurasi_eksperimen.json) - protokol evaluasi, konfigurasi model, dan parameter tuning terpilih.
 
-Notebook membuat atau memperbarui file tersebut di folder `results/` repositori, baik saat dijalankan dari root maupun dari folder `notebook/`. Hasil dapat berbeda jika konfigurasi atau versi pustaka berubah; gunakan artefak dari eksekusi yang sama saat mengutip angka dalam laporan.
+Notebook membuat atau memperbarui file tersebut di folder `results/m2/` repositori, baik saat dijalankan dari root maupun dari folder `notebook/`. Hasil dapat berbeda jika konfigurasi atau versi pustaka berubah; gunakan artefak dari eksekusi yang sama saat mengutip angka dalam laporan.
 
 **Status run:** Notebook telah dijalankan ulang dari awal pada Python 3.11.9, NumPy 1.26.4, pandas 2.3.3, SciPy 1.17.1, dan scikit-learn 1.7.2. Versi tersebut dicatat di JSON, dan output notebook menyimpan hasil eksekusi ini. Cocokkan CSV, JSON, dan output notebook dari run yang sama saat mengutip hasil.
 

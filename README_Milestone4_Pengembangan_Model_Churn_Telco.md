@@ -17,8 +17,8 @@ Keterbatasan yang menjadi dasar eksperimen ini:
 
 | Eksperimen | Model | Pengaturan |
 |---|---|---|
-| A — Previous Best | Random Forest | `n_estimators=200`, `max_depth=10`, `min_samples_leaf=10`, `class_weight='balanced_subsample'`, seed 42 |
-| B — Advanced Model | HistGradientBoosting | Grid search nested untuk `max_iter` 50/100/150 dan `max_leaf_nodes` 7/15/31; `learning_rate` tetap 0,05 |
+| A - Previous Best | Random Forest | `n_estimators=200`, `max_depth=10`, `min_samples_leaf=10`, `class_weight='balanced_subsample'`, seed 42 |
+| B - Advanced Model | HistGradientBoosting | Grid search nested untuk `max_iter` 50/100/150 dan `max_leaf_nodes` 7/15/31; `learning_rate` tetap 0,05 |
 
 Kedua model menggunakan dataset Telco yang sama, 21 fitur termasuk `TenureGroup` dan `TotalServices`, preprocessing `StandardScaler` dan `OneHotEncoder` di dalam pipeline, serta daftar fold luar yang sama. Evaluasi memakai `RepeatedStratifiedKFold` 5-fold × 2 pengulangan (10 outer splits). HistGradientBoosting dituning pada training fold dengan inner `StratifiedKFold` 3-fold dan `average_precision`; fold uji luar tidak dipakai memilih parameter. Grid mencakup sembilan kombinasi dan menambahkan kandidat yang lebih sederhana daripada kombinasi terpilih sebelumnya, tanpa mengubah batas train/test atau protokol tuning nested.
 
@@ -46,15 +46,15 @@ Belum ada rekomendasi model atau threshold operasional. PR-AUC menjadi metrik ut
 ## Artefak
 
 - [Notebook eksperimen](notebook/milestone4_advanced_model_experiments.ipynb)
-- [Laporan Milestone 4 (PDF; hasil eksekusi sebelumnya)](laporan_milestone4.pdf)
-- [Ringkasan perbandingan model](results/perbandingan_model_milestone4.csv)
-- [Skor dan parameter per fold](results/skor_fold_milestone4.csv)
-- [Analisis kesalahan per segmen](results/analisis_error_milestone4.csv)
-- [Konfigurasi dan versi pustaka](results/konfigurasi_model_milestone4.json)
-- [Visualisasi perbandingan](results/perbandingan_model_milestone4.png)
+- [Laporan Milestone 4 (PDF; hasil eksekusi sebelumnya)](results/m4/laporan_milestone4.pdf)
+- [Ringkasan perbandingan model](results/m4/perbandingan_model_milestone4.csv)
+- [Skor dan parameter per fold](results/m4/skor_fold_milestone4.csv)
+- [Analisis kesalahan per segmen](results/m4/analisis_error_milestone4.csv)
+- [Konfigurasi dan versi pustaka](results/m4/konfigurasi_model_milestone4.json)
+- [Visualisasi perbandingan](results/m4/perbandingan_model_milestone4.png)
 
 ## Menjalankan notebook
 
-Pasang dependensi dari `requirement.txt`, jalankan JupyterLab dari root repository, buka notebook Milestone 4, lalu jalankan semua sel dari atas ke bawah. Dataset dibaca langsung dari `data/Churn_Customer_telco.zip`; notebook menyimpan artefak ke `results/`.
+Pasang dependensi dari `requirement.txt`, jalankan JupyterLab dari root repository, buka notebook Milestone 4, lalu jalankan semua sel dari atas ke bawah. Dataset dibaca langsung dari `data/Churn_Customer_telco.zip`; notebook menyimpan artefak ke `results/m4/`.
 
 Laporan PDF merangkum desain, hasil aktual, visualisasi, diagnosis kesalahan, keterbatasan, dan rekomendasi kandidat untuk P12.

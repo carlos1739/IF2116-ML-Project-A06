@@ -25,7 +25,7 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.11.9"
           cache: pip
           cache-dependency-path: requirement.txt
 
@@ -77,7 +77,9 @@ jobs:
           name: notebook-run-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/*.executed.ipynb
-            results/*.csv
-            results/*.json
+            results/**/*.csv
+            results/**/*.json
+            results/**/*.png
+            results/**/*.pdf
           if-no-files-found: warn
           retention-days: 30

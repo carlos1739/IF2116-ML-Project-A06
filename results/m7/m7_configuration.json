@@ -1,0 +1,92 @@
+{
+  "milestone": 7,
+  "project_id": "A06",
+  "dataset": "Telco Customer Churn",
+  "dataset_sha256": "82ff113a9c3e57e7293f4712bd4e95b01dc7d08deb4ec05faef8d1e42e83ea9d",
+  "observations": 7043,
+  "features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "TotalServices"
+  ],
+  "target": "Churn Yes=1; No=0",
+  "selected_final_model": "HistGradientBoosting",
+  "model_parameters": {
+    "max_iter": 150,
+    "max_leaf_nodes": 7,
+    "learning_rate": 0.05,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1.0,
+    "random_state": 42
+  },
+  "diagnostic_split": {
+    "method": "train_test_split stratified",
+    "test_size": 0.25,
+    "random_state": 42,
+    "threshold_descriptive_only": 0.5
+  },
+  "permutation_importance": {
+    "scoring": "average_precision",
+    "n_repeats": 10,
+    "random_state": 42
+  },
+  "robustness": {
+    "numeric_noise_fractions_of_train_std": [
+      0.0,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "split_seeds": [
+      42,
+      17,
+      29,
+      53,
+      71
+    ],
+    "split_test_size": 0.25
+  },
+  "runtime_versions": {
+    "python": "3.11.9",
+    "scikit_learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "scipy": "1.15.2",
+    "matplotlib": "3.11.2"
+  },
+  "limitations": [
+    "Dataset and split choices have been used in earlier project milestones; M7 metrics are retrospective diagnostics, not an independent holdout estimate.",
+    "Permutation importance is predictive association, not causal effect; correlated features can substitute for each other.",
+    "Gaussian noise is synthetic and does not represent every real-world distribution shift.",
+    "Repeated random splits overlap and their standard deviation is descriptive, not an independent confidence interval.",
+    "Threshold 0.5 is descriptive; business costs and intervention capacity are unavailable."
+  ],
+  "artifacts": [
+    "m7_final_evaluation.csv",
+    "m7_permutation_importance.csv",
+    "m7_error_analysis.csv",
+    "m7_segment_metrics.csv",
+    "m7_robustness_perturbation.csv",
+    "m7_split_sensitivity.csv",
+    "m7_confusion_matrix.png",
+    "m7_roc_pr_curves.png",
+    "m7_permutation_importance.png"
+  ]
+}

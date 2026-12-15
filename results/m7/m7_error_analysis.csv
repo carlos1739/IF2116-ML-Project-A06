@@ -1,0 +1,353 @@
+actual_churn,predicted_probability,predicted_churn,error_type,Contract,InternetService,tenure,MonthlyCharges
+0,0.8957427486093641,1,False positive,Month-to-month,Fiber optic,1,84.6
+0,0.8588658566458588,1,False positive,Month-to-month,Fiber optic,1,85.0
+0,0.8463667583077499,1,False positive,Month-to-month,Fiber optic,1,79.15
+0,0.8413062781646498,1,False positive,Month-to-month,Fiber optic,2,84.05
+0,0.8372162967538114,1,False positive,Month-to-month,Fiber optic,7,94.1
+0,0.8333064154988596,1,False positive,Month-to-month,Fiber optic,8,100.15
+0,0.8182472516071038,1,False positive,Month-to-month,Fiber optic,2,91.45
+0,0.811905280488535,1,False positive,Month-to-month,Fiber optic,1,69.9
+0,0.8087603839533118,1,False positive,Month-to-month,Fiber optic,9,99.3
+0,0.7912518796658358,1,False positive,Month-to-month,Fiber optic,4,83.25
+0,0.7864104505766639,1,False positive,Month-to-month,Fiber optic,15,100.15
+0,0.783657192290772,1,False positive,Month-to-month,Fiber optic,9,90.1
+0,0.7812783145001326,1,False positive,Month-to-month,Fiber optic,1,70.7
+0,0.773311929499972,1,False positive,Month-to-month,Fiber optic,5,84.0
+0,0.7726591375239454,1,False positive,Month-to-month,Fiber optic,6,90.75
+0,0.7692858198597294,1,False positive,Month-to-month,Fiber optic,1,74.3
+0,0.7631119711440058,1,False positive,Month-to-month,Fiber optic,11,111.4
+0,0.7609855381206176,1,False positive,Month-to-month,Fiber optic,14,95.8
+0,0.7515050105554469,1,False positive,Month-to-month,Fiber optic,7,74.85
+0,0.7460807902796637,1,False positive,Month-to-month,Fiber optic,14,95.6
+0,0.7432571618795373,1,False positive,Month-to-month,Fiber optic,7,75.4
+0,0.7303350603210734,1,False positive,Month-to-month,Fiber optic,3,74.95
+0,0.7222067466772424,1,False positive,Month-to-month,Fiber optic,8,85.2
+0,0.7207789586398746,1,False positive,Month-to-month,Fiber optic,7,89.15
+0,0.7192271947465695,1,False positive,Month-to-month,Fiber optic,12,89.55
+0,0.718242932702193,1,False positive,Month-to-month,Fiber optic,22,100.65
+0,0.717620829026799,1,False positive,Month-to-month,Fiber optic,15,103.45
+0,0.7146807527013844,1,False positive,Month-to-month,Fiber optic,6,94.05
+0,0.7053982996126049,1,False positive,Month-to-month,Fiber optic,8,87.1
+0,0.692516376711888,1,False positive,Month-to-month,Fiber optic,8,75.25
+0,0.692516376711888,1,False positive,Month-to-month,Fiber optic,8,74.85
+0,0.6808946650521954,1,False positive,Month-to-month,DSL,1,50.05
+0,0.6806262235911198,1,False positive,Month-to-month,Fiber optic,9,85.3
+0,0.6757293592478814,1,False positive,Month-to-month,Fiber optic,2,74.9
+0,0.6750008023963022,1,False positive,Month-to-month,Fiber optic,6,87.95
+0,0.6718495912648961,1,False positive,Month-to-month,Fiber optic,3,89.85
+0,0.6712301020018977,1,False positive,Month-to-month,Fiber optic,8,73.5
+0,0.6684558471463687,1,False positive,Month-to-month,Fiber optic,9,75.85
+0,0.6638098280382524,1,False positive,Month-to-month,Fiber optic,12,94.55
+0,0.6610104394666846,1,False positive,Month-to-month,Fiber optic,6,73.85
+0,0.660056578793361,1,False positive,Month-to-month,DSL,1,55.25
+0,0.6588443760410531,1,False positive,Month-to-month,Fiber optic,22,95.1
+0,0.6553813984403166,1,False positive,Month-to-month,Fiber optic,6,85.95
+0,0.6501442636257119,1,False positive,Month-to-month,Fiber optic,2,70.3
+0,0.6501442636257119,1,False positive,Month-to-month,Fiber optic,3,70.15
+0,0.644424848371266,1,False positive,Month-to-month,DSL,1,48.6
+0,0.6439863962403153,1,False positive,Month-to-month,Fiber optic,12,84.6
+0,0.6361562564029657,1,False positive,Month-to-month,Fiber optic,15,91.0
+0,0.635330290100854,1,False positive,Month-to-month,Fiber optic,3,90.7
+0,0.6288031967666714,1,False positive,Month-to-month,Fiber optic,23,93.5
+0,0.6281264302442024,1,False positive,Month-to-month,Fiber optic,7,74.9
+0,0.6269743203368987,1,False positive,Month-to-month,Fiber optic,8,69.7
+0,0.6264088847438571,1,False positive,Month-to-month,Fiber optic,9,79.75
+0,0.6233300932250605,1,False positive,Month-to-month,Fiber optic,46,98.85
+0,0.6198947804627889,1,False positive,Month-to-month,Fiber optic,21,84.1
+0,0.618847156775836,1,False positive,Month-to-month,Fiber optic,7,71.05
+0,0.6168732138723411,1,False positive,Month-to-month,Fiber optic,4,90.4
+0,0.6165164137859208,1,False positive,Month-to-month,DSL,1,45.2
+0,0.615007453481174,1,False positive,Month-to-month,Fiber optic,38,102.6
+0,0.6105507759626347,1,False positive,Month-to-month,Fiber optic,21,99.85
+0,0.6101886356100348,1,False positive,Month-to-month,Fiber optic,26,98.1
+0,0.6094180355750178,1,False positive,Month-to-month,Fiber optic,2,79.55
+0,0.6061945768245739,1,False positive,Month-to-month,Fiber optic,3,70.3
+0,0.6033838789517018,1,False positive,Month-to-month,Fiber optic,8,74.05
+0,0.6024564908123664,1,False positive,Month-to-month,Fiber optic,3,75.05
+0,0.6014133967950492,1,False positive,Month-to-month,Fiber optic,3,69.6
+0,0.5968854635088664,1,False positive,Month-to-month,DSL,1,45.8
+0,0.5964316602709127,1,False positive,Month-to-month,Fiber optic,3,80.0
+0,0.5926922793930571,1,False positive,Month-to-month,Fiber optic,15,94.65
+0,0.5853909552495589,1,False positive,Month-to-month,Fiber optic,7,69.9
+0,0.5848196561493944,1,False positive,Month-to-month,Fiber optic,46,104.45
+0,0.5824327186390135,1,False positive,Month-to-month,DSL,1,44.0
+0,0.5786793962525081,1,False positive,Month-to-month,Fiber optic,33,100.0
+0,0.5744195171755924,1,False positive,Month-to-month,Fiber optic,56,101.05
+0,0.5702057494659195,1,False positive,Month-to-month,Fiber optic,5,90.35
+0,0.566661750823424,1,False positive,Month-to-month,Fiber optic,4,90.65
+0,0.5641602341125501,1,False positive,Month-to-month,Fiber optic,25,105.5
+0,0.5640716923060101,1,False positive,Month-to-month,Fiber optic,12,79.95
+0,0.5581625830504957,1,False positive,Month-to-month,DSL,2,55.3
+0,0.557895439283586,1,False positive,Month-to-month,Fiber optic,21,95.4
+0,0.5576801526962419,1,False positive,Month-to-month,Fiber optic,2,70.35
+0,0.5550510857161787,1,False positive,Month-to-month,DSL,3,54.2
+0,0.5546502605238789,1,False positive,Month-to-month,Fiber optic,5,78.75
+0,0.554375339445806,1,False positive,Month-to-month,Fiber optic,14,78.1
+0,0.553538328817014,1,False positive,Month-to-month,Fiber optic,16,75.4
+0,0.5508289395364195,1,False positive,Month-to-month,Fiber optic,23,90.45
+0,0.5501585167374541,1,False positive,Month-to-month,Fiber optic,5,75.65
+0,0.5498532823356572,1,False positive,Month-to-month,DSL,2,56.55
+0,0.5488363074078938,1,False positive,Month-to-month,Fiber optic,22,88.75
+0,0.5486414210108813,1,False positive,Month-to-month,Fiber optic,12,84.6
+0,0.5477872588975812,1,False positive,Month-to-month,Fiber optic,5,70.05
+0,0.5456540379580608,1,False positive,Month-to-month,DSL,1,44.0
+0,0.5431260679398274,1,False positive,Month-to-month,Fiber optic,42,100.3
+0,0.5425740797990263,1,False positive,Month-to-month,Fiber optic,2,70.7
+0,0.542276259387224,1,False positive,Month-to-month,Fiber optic,9,75.85
+0,0.5410865654726617,1,False positive,Month-to-month,DSL,5,64.0
+0,0.5403169128691578,1,False positive,Month-to-month,Fiber optic,6,74.1
+0,0.5370456795356279,1,False positive,Month-to-month,Fiber optic,30,101.3
+0,0.5363407412572536,1,False positive,Month-to-month,Fiber optic,22,104.6
+0,0.5363182163180799,1,False positive,Month-to-month,Fiber optic,18,95.95
+0,0.535253863405518,1,False positive,Month-to-month,Fiber optic,24,80.5
+0,0.5291949649814638,1,False positive,Month-to-month,Fiber optic,3,74.55
+0,0.5268918880955303,1,False positive,Month-to-month,DSL,1,49.9
+0,0.521118490143527,1,False positive,Month-to-month,Fiber optic,54,99.05
+0,0.5207927216529947,1,False positive,Month-to-month,Fiber optic,4,72.75
+0,0.5202110819250891,1,False positive,Month-to-month,Fiber optic,3,90.4
+0,0.5197204122928715,1,False positive,Month-to-month,Fiber optic,6,78.95
+0,0.5197187988462331,1,False positive,Month-to-month,DSL,2,24.9
+0,0.5138058626845775,1,False positive,Month-to-month,Fiber optic,7,69.15
+0,0.5121758654219734,1,False positive,Month-to-month,Fiber optic,70,106.05
+0,0.5119867862422424,1,False positive,Month-to-month,Fiber optic,48,103.85
+0,0.5116994360689973,1,False positive,Month-to-month,Fiber optic,12,79.55
+0,0.509559888075232,1,False positive,Month-to-month,DSL,1,25.35
+0,0.5090932694933893,1,False positive,Month-to-month,DSL,1,49.95
+0,0.5070060232994061,1,False positive,Month-to-month,Fiber optic,34,75.55
+0,0.5056337029549994,1,False positive,Month-to-month,Fiber optic,28,110.85
+0,0.5039268737667856,1,False positive,Month-to-month,Fiber optic,5,69.95
+0,0.5033548507212655,1,False positive,Month-to-month,DSL,1,45.3
+0,0.5033514963644488,1,False positive,Month-to-month,Fiber optic,34,96.35
+0,0.5013998545438477,1,False positive,Month-to-month,Fiber optic,38,101.15
+0,0.5001178188040379,1,False positive,Month-to-month,DSL,3,29.9
+1,0.4990461984338958,0,False negative,Month-to-month,Fiber optic,20,79.15
+1,0.4987104906809609,0,False negative,Month-to-month,Fiber optic,13,89.05
+1,0.49378527908655184,0,False negative,Month-to-month,Fiber optic,50,95.05
+1,0.4936479290749237,0,False negative,Month-to-month,Fiber optic,19,86.0
+1,0.4919804105045942,0,False negative,Month-to-month,Fiber optic,23,90.6
+1,0.4914156533971822,0,False negative,Month-to-month,Fiber optic,13,89.4
+1,0.4913212252516522,0,False negative,Month-to-month,DSL,1,50.45
+1,0.49114664284792736,0,False negative,Month-to-month,Fiber optic,34,94.25
+1,0.4890302678791255,0,False negative,Month-to-month,Fiber optic,37,76.5
+1,0.4890302678791255,0,False negative,Month-to-month,Fiber optic,37,76.25
+1,0.48620797832197377,0,False negative,Month-to-month,DSL,1,45.95
+1,0.485972725323626,0,False negative,Month-to-month,Fiber optic,32,78.9
+1,0.48491192242405473,0,False negative,Month-to-month,DSL,1,49.25
+1,0.4825039463329669,0,False negative,Month-to-month,Fiber optic,20,85.8
+1,0.4822808385302904,0,False negative,Month-to-month,Fiber optic,23,74.95
+1,0.4801606111699363,0,False negative,Month-to-month,Fiber optic,13,74.4
+1,0.4778794480095867,0,False negative,Month-to-month,Fiber optic,30,90.25
+1,0.47712788873661516,0,False negative,Month-to-month,Fiber optic,31,91.15
+1,0.47302282792076195,0,False negative,Month-to-month,DSL,52,49.15
+1,0.47280777430925,0,False negative,Month-to-month,DSL,2,45.35
+1,0.47155980224726096,0,False negative,Month-to-month,DSL,14,50.75
+1,0.47116706843515194,0,False negative,Month-to-month,Fiber optic,16,95.6
+1,0.47052054244954583,0,False negative,Month-to-month,DSL,1,29.95
+1,0.46934856289894544,0,False negative,Month-to-month,Fiber optic,29,78.9
+1,0.46692849649060825,0,False negative,Month-to-month,DSL,2,44.95
+1,0.4629980869172132,0,False negative,Month-to-month,Fiber optic,18,90.7
+1,0.4624582734209586,0,False negative,Month-to-month,Fiber optic,42,106.15
+1,0.4608128415698871,0,False negative,Month-to-month,Fiber optic,32,96.2
+1,0.45925065556779615,0,False negative,Month-to-month,DSL,3,25.25
+1,0.4579426467118573,0,False negative,Month-to-month,Fiber optic,57,100.6
+1,0.45736658832871424,0,False negative,Month-to-month,DSL,1,44.65
+1,0.4569343598552697,0,False negative,Month-to-month,DSL,1,53.95
+1,0.4558671803582488,0,False negative,Month-to-month,Fiber optic,36,85.25
+1,0.45302862566472807,0,False negative,Month-to-month,DSL,1,48.55
+1,0.45253479995941837,0,False negative,Month-to-month,Fiber optic,27,75.5
+1,0.449468697555077,0,False negative,Month-to-month,Fiber optic,17,76.45
+1,0.4456721274766302,0,False negative,Month-to-month,Fiber optic,32,74.4
+1,0.44311625965855056,0,False negative,Month-to-month,Fiber optic,7,76.45
+1,0.44278905154338716,0,False negative,Month-to-month,DSL,3,35.2
+1,0.44253062988289094,0,False negative,Month-to-month,DSL,3,69.35
+1,0.4410673723560028,0,False negative,Month-to-month,DSL,1,62.05
+1,0.43988665709515845,0,False negative,Month-to-month,Fiber optic,49,99.05
+1,0.43773412956602803,0,False negative,Month-to-month,Fiber optic,15,75.3
+1,0.4360880410227594,0,False negative,Month-to-month,Fiber optic,43,77.85
+1,0.43492490123652616,0,False negative,Month-to-month,Fiber optic,21,104.4
+1,0.4330641311364343,0,False negative,Month-to-month,Fiber optic,17,76.65
+1,0.4320703141678661,0,False negative,Month-to-month,Fiber optic,13,88.35
+1,0.4306322532585076,0,False negative,Month-to-month,DSL,3,49.9
+1,0.42894892128285567,0,False negative,Month-to-month,Fiber optic,8,75.0
+1,0.42834958353772096,0,False negative,Month-to-month,DSL,1,49.9
+1,0.426521627472504,0,False negative,Month-to-month,No,1,20.2
+1,0.426521627472504,0,False negative,Month-to-month,No,1,20.1
+1,0.426521627472504,0,False negative,Month-to-month,No,1,20.2
+1,0.42426252314978513,0,False negative,Month-to-month,Fiber optic,28,81.05
+1,0.42268134753774006,0,False negative,Month-to-month,DSL,5,50.6
+1,0.42079906873532724,0,False negative,Month-to-month,Fiber optic,12,78.1
+1,0.4200364672472219,0,False negative,Month-to-month,Fiber optic,47,98.75
+1,0.4191363220108683,0,False negative,Month-to-month,Fiber optic,61,99.15
+1,0.4178138007224236,0,False negative,Month-to-month,Fiber optic,17,85.35
+1,0.4167457246532212,0,False negative,Month-to-month,Fiber optic,36,90.85
+1,0.41556182981963896,0,False negative,Month-to-month,Fiber optic,54,111.1
+1,0.41542966833008216,0,False negative,Month-to-month,Fiber optic,37,106.75
+1,0.41391084251184207,0,False negative,Month-to-month,Fiber optic,14,90.45
+1,0.41070548325429956,0,False negative,Month-to-month,Fiber optic,16,72.65
+1,0.41010370601405954,0,False negative,Month-to-month,Fiber optic,16,89.05
+1,0.40604758717298534,0,False negative,Month-to-month,DSL,9,34.7
+1,0.40575174354655713,0,False negative,Month-to-month,Fiber optic,22,90.5
+1,0.40546642356865464,0,False negative,Month-to-month,DSL,2,50.15
+1,0.40421764484582057,0,False negative,Month-to-month,Fiber optic,22,89.25
+1,0.39847266770821954,0,False negative,Month-to-month,DSL,10,72.15
+1,0.3981905006290454,0,False negative,Month-to-month,Fiber optic,32,85.95
+1,0.39391317449072016,0,False negative,Month-to-month,Fiber optic,18,78.55
+1,0.3937697799891104,0,False negative,Month-to-month,DSL,10,33.9
+1,0.3913210079272963,0,False negative,Month-to-month,No,1,20.55
+1,0.39065635520776676,0,False negative,Month-to-month,Fiber optic,16,74.3
+1,0.38823650032744117,0,False negative,Month-to-month,DSL,9,29.95
+1,0.38762044978213694,0,False negative,Month-to-month,DSL,13,48.75
+1,0.3866815110503009,0,False negative,Month-to-month,Fiber optic,31,93.8
+1,0.38271032526004084,0,False negative,Month-to-month,Fiber optic,66,99.5
+1,0.3810185232383826,0,False negative,Month-to-month,DSL,3,31.0
+1,0.38027319558604644,0,False negative,Month-to-month,Fiber optic,55,96.75
+1,0.3763255421629427,0,False negative,Month-to-month,Fiber optic,34,79.6
+1,0.3742621893973765,0,False negative,Month-to-month,Fiber optic,32,106.35
+1,0.37343581469963705,0,False negative,Month-to-month,Fiber optic,25,89.15
+1,0.3734192144014513,0,False negative,Month-to-month,Fiber optic,46,96.05
+1,0.37341855103054866,0,False negative,Month-to-month,Fiber optic,36,97.35
+1,0.3678604157283445,0,False negative,Month-to-month,Fiber optic,50,71.05
+1,0.36675388425592387,0,False negative,Month-to-month,Fiber optic,33,80.6
+1,0.3648253678939173,0,False negative,Month-to-month,Fiber optic,12,81.7
+1,0.36099717416283805,0,False negative,Month-to-month,Fiber optic,34,109.8
+1,0.35925385103694174,0,False negative,Month-to-month,Fiber optic,50,103.7
+1,0.3565288102131575,0,False negative,Month-to-month,Fiber optic,17,80.85
+1,0.3563036017050572,0,False negative,Month-to-month,DSL,40,39.3
+1,0.3550852201319939,0,False negative,Month-to-month,Fiber optic,15,86.2
+1,0.35496853622938335,0,False negative,Month-to-month,Fiber optic,38,74.95
+1,0.3547768452866674,0,False negative,Month-to-month,DSL,17,45.05
+1,0.351841582500913,0,False negative,Month-to-month,DSL,13,31.05
+1,0.3490471058875296,0,False negative,Month-to-month,No,1,20.1
+1,0.3490471058875296,0,False negative,Month-to-month,No,1,19.75
+1,0.3490471058875296,0,False negative,Month-to-month,No,1,20.4
+1,0.3490471058875296,0,False negative,Month-to-month,No,1,20.25
+1,0.3490471058875296,0,False negative,Month-to-month,No,1,19.8
+1,0.3453042254820502,0,False negative,Month-to-month,Fiber optic,35,100.5
+1,0.3439619807139337,0,False negative,Month-to-month,DSL,13,23.9
+1,0.3391722182819267,0,False negative,Month-to-month,DSL,20,24.45
+1,0.33888216010481503,0,False negative,Month-to-month,DSL,6,30.5
+1,0.33860291036216644,0,False negative,Month-to-month,Fiber optic,18,95.15
+1,0.33427424383672943,0,False negative,Month-to-month,Fiber optic,36,87.55
+1,0.3299924442402859,0,False negative,Month-to-month,No,1,19.4
+1,0.3292145785379338,0,False negative,Month-to-month,Fiber optic,32,80.35
+1,0.3274779381333373,0,False negative,Month-to-month,DSL,15,59.45
+1,0.32720685505922487,0,False negative,Month-to-month,Fiber optic,32,84.15
+1,0.32709716607157147,0,False negative,Month-to-month,Fiber optic,32,108.15
+1,0.32659923290853565,0,False negative,Month-to-month,Fiber optic,29,80.15
+1,0.3210868308609105,0,False negative,Month-to-month,Fiber optic,24,75.4
+1,0.3208271995788538,0,False negative,Month-to-month,DSL,7,40.1
+1,0.31726470835792187,0,False negative,One year,Fiber optic,19,100.95
+1,0.3145075931042273,0,False negative,Month-to-month,Fiber optic,28,94.5
+1,0.3140711123764735,0,False negative,Month-to-month,Fiber optic,15,69.0
+1,0.31020063814295196,0,False negative,Month-to-month,Fiber optic,57,95.25
+1,0.3029807390706254,0,False negative,Month-to-month,Fiber optic,33,86.15
+1,0.3022148834043988,0,False negative,Month-to-month,No,1,21.0
+1,0.2987059200494971,0,False negative,One year,Fiber optic,4,105.65
+1,0.2983233378592325,0,False negative,Month-to-month,DSL,5,46.0
+1,0.29750352636263855,0,False negative,Month-to-month,Fiber optic,17,91.85
+1,0.2967094226153742,0,False negative,Month-to-month,DSL,2,56.7
+1,0.29553511267453103,0,False negative,One year,Fiber optic,55,104.15
+1,0.28974968880627167,0,False negative,Month-to-month,DSL,24,40.65
+1,0.2877549636228434,0,False negative,One year,Fiber optic,70,109.5
+1,0.2854264907571086,0,False negative,Month-to-month,Fiber optic,46,85.0
+1,0.28453802714300996,0,False negative,Month-to-month,Fiber optic,23,83.8
+1,0.2843397899116315,0,False negative,One year,Fiber optic,67,111.3
+1,0.2823514503891174,0,False negative,Month-to-month,DSL,16,49.95
+1,0.2814652531148742,0,False negative,One year,Fiber optic,41,102.6
+1,0.2789497443983694,0,False negative,Month-to-month,DSL,7,34.5
+1,0.2783391855687926,0,False negative,Month-to-month,DSL,4,50.7
+1,0.27776159319828936,0,False negative,Month-to-month,DSL,15,51.55
+1,0.2701116754188695,0,False negative,Month-to-month,DSL,4,49.35
+1,0.26541656106908096,0,False negative,Month-to-month,Fiber optic,40,79.2
+1,0.26454314177884547,0,False negative,Month-to-month,DSL,42,50.25
+1,0.2618550098169453,0,False negative,One year,Fiber optic,53,106.95
+1,0.2543569134991239,0,False negative,Month-to-month,DSL,4,50.05
+1,0.2532527128436656,0,False negative,Month-to-month,No,1,19.3
+1,0.25261204617177124,0,False negative,Month-to-month,DSL,4,60.4
+1,0.25218285007325447,0,False negative,Month-to-month,DSL,7,59.5
+1,0.2509418281444792,0,False negative,Month-to-month,DSL,16,50.15
+1,0.25059610789448683,0,False negative,One year,Fiber optic,62,103.75
+1,0.24691829028938528,0,False negative,Month-to-month,Fiber optic,23,75.6
+1,0.24113128038886564,0,False negative,One year,Fiber optic,65,106.25
+1,0.23229970899637692,0,False negative,Month-to-month,DSL,4,61.45
+1,0.23193728495481936,0,False negative,One year,DSL,11,41.6
+1,0.23046247352016735,0,False negative,Month-to-month,DSL,18,49.55
+1,0.229605485480683,0,False negative,Month-to-month,DSL,13,55.95
+1,0.229605485480683,0,False negative,Month-to-month,DSL,18,57.45
+1,0.22719599575172608,0,False negative,Month-to-month,No,1,19.3
+1,0.22675042193251851,0,False negative,One year,Fiber optic,56,111.95
+1,0.22561827540451684,0,False negative,Month-to-month,DSL,24,39.1
+1,0.22366500587257496,0,False negative,Month-to-month,Fiber optic,30,91.7
+1,0.22346485941407332,0,False negative,Month-to-month,No,2,19.6
+1,0.22316217119068746,0,False negative,One year,Fiber optic,61,104.4
+1,0.22257212661491937,0,False negative,Month-to-month,DSL,5,53.85
+1,0.21168595556585768,0,False negative,One year,Fiber optic,40,99.2
+1,0.20097955052643698,0,False negative,Month-to-month,DSL,15,55.7
+1,0.19544165006614606,0,False negative,One year,Fiber optic,60,94.4
+1,0.19393138212843397,0,False negative,One year,Fiber optic,25,89.05
+1,0.193893677503627,0,False negative,Month-to-month,DSL,12,61.65
+1,0.1889754863167768,0,False negative,One year,Fiber optic,70,115.65
+1,0.1888977300621509,0,False negative,One year,Fiber optic,17,98.6
+1,0.18681575222140379,0,False negative,Month-to-month,DSL,10,55.2
+1,0.18644654438389488,0,False negative,One year,Fiber optic,28,90.1
+1,0.18401321998470946,0,False negative,One year,Fiber optic,61,106.0
+1,0.18132454741324952,0,False negative,One year,Fiber optic,49,100.45
+1,0.17802158986420297,0,False negative,One year,Fiber optic,63,99.9
+1,0.17756051069667514,0,False negative,One year,Fiber optic,14,105.95
+1,0.17719582350360386,0,False negative,Month-to-month,DSL,31,55.25
+1,0.1749504083749313,0,False negative,One year,Fiber optic,54,106.55
+1,0.17254183162284273,0,False negative,Month-to-month,DSL,48,45.3
+1,0.16964637495082818,0,False negative,Month-to-month,No,3,19.6
+1,0.15979096753479588,0,False negative,Month-to-month,DSL,6,55.9
+1,0.1595670490612578,0,False negative,One year,Fiber optic,28,106.1
+1,0.15732058778583194,0,False negative,One year,DSL,22,69.5
+1,0.15638041799484412,0,False negative,One year,Fiber optic,46,105.2
+1,0.15168268664241202,0,False negative,Month-to-month,DSL,11,48.55
+1,0.14873538594131686,0,False negative,Month-to-month,DSL,46,30.3
+1,0.1480305463467292,0,False negative,Month-to-month,No,4,20.95
+1,0.14548261257347747,0,False negative,Month-to-month,DSL,55,54.55
+1,0.14274946549412926,0,False negative,Month-to-month,No,8,19.65
+1,0.14242361713163348,0,False negative,Month-to-month,DSL,35,72.25
+1,0.14015797053706402,0,False negative,Month-to-month,DSL,24,54.75
+1,0.13699295933999703,0,False negative,One year,DSL,12,74.05
+1,0.13624023326832774,0,False negative,Month-to-month,No,2,20.65
+1,0.1343795148438701,0,False negative,One year,DSL,54,70.15
+1,0.13412608023315917,0,False negative,Month-to-month,DSL,24,55.65
+1,0.13220017193115846,0,False negative,Month-to-month,No,3,19.85
+1,0.1298402439262517,0,False negative,Month-to-month,No,2,19.5
+1,0.12763969195032518,0,False negative,Month-to-month,DSL,39,48.95
+1,0.12633426373045648,0,False negative,One year,Fiber optic,59,85.55
+1,0.12382527273973487,0,False negative,Month-to-month,No,6,19.5
+1,0.1232511932409288,0,False negative,Month-to-month,DSL,40,55.25
+1,0.11251239426540298,0,False negative,One year,DSL,46,59.9
+1,0.11250421316989169,0,False negative,One year,Fiber optic,62,102.0
+1,0.11204294521947633,0,False negative,One year,Fiber optic,38,70.45
+1,0.1089005310815843,0,False negative,Month-to-month,DSL,31,65.25
+1,0.10780044905547352,0,False negative,Month-to-month,DSL,30,51.2
+1,0.09761183208239746,0,False negative,Month-to-month,No,5,19.35
+1,0.09696170359151242,0,False negative,One year,DSL,51,59.3
+1,0.09297291532655377,0,False negative,One year,DSL,53,60.45
+1,0.08966622223514559,0,False negative,Two year,Fiber optic,57,112.95
+1,0.08610945789574226,0,False negative,One year,DSL,35,85.95
+1,0.0814413084741883,0,False negative,Two year,Fiber optic,57,95.25
+1,0.08002531995028946,0,False negative,Two year,Fiber optic,67,108.75
+1,0.07780720940523311,0,False negative,Two year,Fiber optic,68,113.15
+1,0.07214453704657348,0,False negative,One year,DSL,57,70.1
+1,0.06993250254506271,0,False negative,Two year,Fiber optic,61,94.1
+1,0.06504879031350855,0,False negative,Month-to-month,No,7,19.25
+1,0.06267947360475187,0,False negative,One year,DSL,22,67.5
+1,0.0588228940248127,0,False negative,Two year,Fiber optic,39,80.45
+1,0.05843122124919528,0,False negative,Month-to-month,No,9,18.95
+1,0.05817640606643427,0,False negative,Month-to-month,No,31,19.55
+1,0.05498004806820663,0,False negative,One year,DSL,48,60.35
+1,0.05380848170084836,0,False negative,One year,DSL,21,77.5
+1,0.05202822392255297,0,False negative,Two year,Fiber optic,70,98.3
+1,0.05069271220347089,0,False negative,Two year,Fiber optic,48,95.5
+1,0.04876943371557625,0,False negative,One year,DSL,34,64.4
+1,0.04842380052251733,0,False negative,Month-to-month,No,11,19.25
+1,0.04205953520541495,0,False negative,One year,No,2,19.85
+1,0.041318030495042915,0,False negative,Month-to-month,No,12,19.0
+1,0.035449866768535766,0,False negative,One year,No,45,20.4
+1,0.027376684620563363,0,False negative,Two year,DSL,55,57.55
+1,0.022985281052473296,0,False negative,One year,No,2,19.3
+1,0.011747986843810263,0,False negative,Two year,DSL,72,92.45

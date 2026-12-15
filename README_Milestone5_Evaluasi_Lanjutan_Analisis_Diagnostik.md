@@ -141,4 +141,4 @@ SD dihitung dengan `ddof=1`. Nilainya bersifat deskriptif, bukan interval keperc
 
 Pasang dependensi dari `requirement.txt`, jalankan JupyterLab dari root repository, buka [notebook/milestone5_diagnostic_analysis.ipynb](notebook/milestone5_diagnostic_analysis.ipynb), lalu jalankan semua sel dari atas ke bawah. Dataset dibaca langsung dari `data/Churn_Customer_telco.zip`; notebook menampilkan tabel dan visualisasi secara inline.
 
-**Catatan reproduksibilitas:** verifikasi notebook pada sesi ini memakai Python 3.11.9, NumPy 2.4.6, pandas 3.0.6, dan scikit-learn 1.9.1; versi NumPy, pandas, dan scikit-learn tersebut berada di luar rentang yang dideklarasikan di `requirement.txt`. Jalankan ulang dengan versi yang sesuai sebelum mengutip angka hasil untuk pengumpulan.
+**Catatan reproduksibilitas:** notebook dijalankan dengan Python 3.11.9, NumPy 2.4.6, pandas 3.0.6, dan scikit-learn 1.9.1. Versi paket tersebut kini dicatat di `requirement.txt`; SciPy dan Matplotlib pada run ini juga memenuhi rentang yang ditetapkan.

@@ -174,9 +174,9 @@
     "scipy": "1.17.1"
   },
   "artifacts": {
-    "summary_csv": "results/perbandingan_model_milestone4.csv",
-    "fold_scores_csv": "results/skor_fold_milestone4.csv",
-    "error_analysis_csv": "results/analisis_error_milestone4.csv",
-    "comparison_plot": "results/perbandingan_model_milestone4.png"
+    "summary_csv": "results/m4/perbandingan_model_milestone4.csv",
+    "fold_scores_csv": "results/m4/skor_fold_milestone4.csv",
+    "error_analysis_csv": "results/m4/analisis_error_milestone4.csv",
+    "comparison_plot": "results/m4/perbandingan_model_milestone4.png"
   }
 }

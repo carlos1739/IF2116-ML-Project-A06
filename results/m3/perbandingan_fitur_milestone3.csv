@@ -1,0 +1,4 @@
+Konfigurasi,Fitur input,Accuracy (mean),Accuracy (std),Precision (mean),Precision (std),Recall (mean),Recall (std),F1 (mean),F1 (std),PR-AUC (mean),PR-AUC (std),Fitur terpilih setelah preprocessing
+A - Original,19,0.765914,0.008826,0.542007,0.011977,0.761185,0.029011,0.632992,0.015778,0.661369,0.020657,
+B - Engineered,21,0.765393,0.009144,0.541276,0.012778,0.762614,0.027632,0.632955,0.014899,0.662126,0.019473,
+C - Engineered + Selected,21,0.76402,0.008153,0.539281,0.011081,0.761543,0.026227,0.631264,0.013979,0.65854,0.020862,20.0

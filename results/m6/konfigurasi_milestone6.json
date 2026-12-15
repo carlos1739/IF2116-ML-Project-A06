@@ -1,0 +1,112 @@
+{
+  "milestone": 6,
+  "dataset": "Telco Customer Churn",
+  "observations": 7043,
+  "features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "TotalServices"
+  ],
+  "positive_class": "Churn = Yes (1)",
+  "preprocessing": "StandardScaler dan OneHotEncoder di dalam Pipeline; di-fit ulang pada setiap fold",
+  "feature_notes": {
+    "TotalServices": "Jumlah layanan bernilai Yes, dihitung per pelanggan tanpa menggunakan target.",
+    "TenureGroup": "Dikecualikan karena batas kelompok dipilih setelah EDA target pada milestone sebelumnya."
+  },
+  "outer_cv": "RepeatedStratifiedKFold 5-fold x 2 repeats",
+  "inner_cv": "StratifiedKFold 3-fold, shuffle=True",
+  "random_state": 42,
+  "tuning_metric": "PR-AUC (average precision)",
+  "parameter_grids": {
+    "Logistic Regression (baseline)": {
+      "grid": {},
+      "combinations": 1
+    },
+    "Random Forest": {
+      "grid": {
+        "model__n_estimators": [
+          150,
+          300
+        ],
+        "model__max_depth": [
+          8,
+          null
+        ],
+        "model__min_samples_leaf": [
+          5,
+          10
+        ]
+      },
+      "combinations": 8
+    },
+    "HistGradientBoosting": {
+      "grid": {
+        "model__max_iter": [
+          100,
+          150
+        ],
+        "model__max_leaf_nodes": [
+          7,
+          15
+        ],
+        "model__learning_rate": [
+          0.05,
+          0.1
+        ]
+      },
+      "combinations": 8
+    }
+  },
+  "selection_rule": "Pilih kandidat dengan inner-CV PR-AUC tertinggi pada setiap outer fold; ukur hasil pemilihan tersebut di outer fold.",
+  "selection_counts": {
+    "Random Forest": 4,
+    "HistGradientBoosting": 6
+  },
+  "selected_final_model": "HistGradientBoosting",
+  "selection_tie_break": "Frekuensi terpilih tertinggi oleh inner CV.",
+  "final_best_parameters": {
+    "model__learning_rate": 0.05,
+    "model__max_iter": 150,
+    "model__max_leaf_nodes": 7
+  },
+  "final_full_data_cv_pr_auc_mean": 0.6644140883905308,
+  "final_full_data_cv_pr_auc_std": 0.015068192960951259,
+  "runtime_versions": {
+    "python": "3.11.9",
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.4.6",
+    "scipy": "1.15.2"
+  },
+  "limitations": [
+    "Repeated outer folds saling berkaitan; SD bersifat deskriptif, bukan interval kepercayaan.",
+    "Dataset yang sama telah dipakai pada milestone sebelumnya; bukan holdout independen proyek.",
+    "Metrik threshold 0.5 bersifat deskriptif dan bukan keputusan biaya bisnis.",
+    "Baseline Logistic Regression tidak dituning; Random Forest memakai balanced_subsample, sedangkan HistGradientBoosting tidak memakai bobot kelas eksplisit."
+  ],
+  "artifacts": {
+    "comparison": "perbandingan_model_milestone6.csv",
+    "outer_fold_scores": "skor_fold_milestone6.csv",
+    "tuning_results": "hasil_tuning_milestone6.csv",
+    "model_selection_outer": "seleksi_model_outer_milestone6.csv",
+    "final_justification": "justifikasi_model_final_milestone6.csv",
+    "comparison_plot": "perbandingan_model_milestone6.png"
+  }
+}

@@ -29,9 +29,9 @@ Notebook juga melaporkan tipe, jumlah kategori, missing values, ringkasan distri
 
 | Konfigurasi | Definisi |
 |---|---|
-| A — Original | Fitur asli selain `customerID` dan target |
-| B — Engineered | A ditambah `TenureGroup` dan `TotalServices` |
-| C — Engineered + Selected | B, lalu `SelectKBest(mutual_info_classif)` memilih 20 kolom setelah preprocessing pada setiap training fold |
+| A - Original | Fitur asli selain `customerID` dan target |
+| B - Engineered | A ditambah `TenureGroup` dan `TotalServices` |
+| C - Engineered + Selected | B, lalu `SelectKBest(mutual_info_classif)` memilih 20 kolom setelah preprocessing pada setiap training fold |
 
 **Model tetap:** Random Forest dengan `n_estimators=200`, `max_depth=10`, `min_samples_leaf=10`, `class_weight='balanced_subsample'`, dan seed 42. Tidak dilakukan tuning ulang supaya perbedaan eksperimen berfokus pada fitur.
 
@@ -49,9 +49,9 @@ Notebook sudah dijalankan pada dataset proyek (7.043 pelanggan; 19 fitur asli, 2
 
 | Konfigurasi | Fitur input | Accuracy | Precision | Recall | F1 | PR-AUC |
 |---|---:|---:|---:|---:|---:|---:|
-| A — Original | 19 | 0,7659 ± 0,0088 | 0,5420 ± 0,0120 | 0,7612 ± 0,0290 | 0,6330 ± 0,0158 | 0,6614 ± 0,0207 |
-| B — Engineered | 21 | 0,7654 ± 0,0091 | 0,5413 ± 0,0128 | 0,7626 ± 0,0276 | 0,6330 ± 0,0149 | **0,6621 ± 0,0195** |
-| C — Engineered + Selected | 21 input; 20 kolom setelah encoding dipilih | 0,7640 ± 0,0082 | 0,5393 ± 0,0111 | 0,7615 ± 0,0262 | 0,6313 ± 0,0140 | 0,6585 ± 0,0209 |
+| A - Original | 19 | 0,7659 ± 0,0088 | 0,5420 ± 0,0120 | 0,7612 ± 0,0290 | 0,6330 ± 0,0158 | 0,6614 ± 0,0207 |
+| B - Engineered | 21 | 0,7654 ± 0,0091 | 0,5413 ± 0,0128 | 0,7626 ± 0,0276 | 0,6330 ± 0,0149 | **0,6621 ± 0,0195** |
+| C - Engineered + Selected | 21 input; 20 kolom setelah encoding dipilih | 0,7640 ± 0,0082 | 0,5393 ± 0,0111 | 0,7615 ± 0,0262 | 0,6313 ± 0,0140 | 0,6585 ± 0,0209 |
 
 Angka ditulis sebagai mean ± standar deviasi dari 15 fold per konfigurasi. Berdasarkan mean CSV sebelum pembulatan, PR-AUC B lebih tinggi daripada A sebesar 0,000757 (sekitar 0,0008). Jika selisih dihitung dari mean yang sudah dibulatkan pada tabel (0,6621 − 0,6614), hasil tampilannya 0,0007. Untuk konsistensi, interpretasi di sini memakai selisih dari angka CSV sebelum pembulatan. Peningkatan ini **belum menunjukkan perbaikan yang meyakinkan**. Recall juga hanya naik sekitar 0,0014. C tidak mengungguli B pada metrik utama. Dengan demikian, hasil saat ini mendukung B sebagai konfigurasi terbaik secara nominal menurut PR-AUC, tetapi A tetap pilihan yang lebih ringkas bila kesederhanaan lebih diprioritaskan; seleksi C belum memberi alasan untuk mengurangi fitur.
 
@@ -61,8 +61,8 @@ Pada C, fitur tertransformasi seperti `tenure`, `MonthlyCharges`, `TotalCharges`
 
 Hasil tabel dan visualisasi dapat direproduksi dengan menjalankan semua sel di notebook. CSV serta parameter konfigurasi hasil eksekusi disimpan di:
 
-- [results/perbandingan_fitur_milestone3.csv](results/perbandingan_fitur_milestone3.csv)
-- [results/konfigurasi_fitur_milestone3.json](results/konfigurasi_fitur_milestone3.json)
+- [results/m3/perbandingan_fitur_milestone3.csv](results/m3/perbandingan_fitur_milestone3.csv)
+- [results/m3/konfigurasi_fitur_milestone3.json](results/m3/konfigurasi_fitur_milestone3.json)
 
 Saat membahas hasil, bandingkan mean dan standar deviasi, PR-AUC bersama Recall/Precision, serta jumlah fitur. Jangan menganggap perbedaan kecil sebagai bukti kemenangan yang meyakinkan: fold pada repeated CV saling berkaitan dan simpangan antar-fold bukan interval kepercayaan independen. Keputusan konfigurasi lanjutan sebaiknya mengikuti hasil run notebook dan kebutuhan trade-off deteksi churn.
 
@@ -92,7 +92,7 @@ Notebook dan dokumen ini mencakup project overview/temuan terdahulu, karakterist
 
 ## Referensi
 
-- [Telco Customer Churn — Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
+- [Telco Customer Churn - Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
 - [scikit-learn: Pipelines and composite estimators](https://scikit-learn.org/stable/modules/compose.html)
 - [scikit-learn: Feature selection](https://scikit-learn.org/stable/modules/feature_selection.html)
 - [scikit-learn: Cross-validation](https://scikit-learn.org/stable/modules/cross_validation.html)
