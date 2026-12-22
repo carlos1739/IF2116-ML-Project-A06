@@ -1,0 +1,17 @@
+{
+  "project_id": "A06",
+  "selection_source": "results/evaluation/m6/konfigurasi_milestone6.json",
+  "selected_model": "HistGradientBoosting",
+  "selection_rule": "Frekuensi tertinggi dipilih inner CV per outer fold; HGB dipilih 6/10 fold dan Random Forest 4/10 fold.",
+  "parameters": {
+    "max_iter": 150,
+    "max_leaf_nodes": 7,
+    "learning_rate": 0.05,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1.0,
+    "random_state": 42
+  },
+  "outer_cv_pr_auc_mean": 0.6628,
+  "outer_cv_pr_auc_std": 0.0204,
+  "warning": "The M7 split is retrospective diagnostics, not an independent holdout. The model is not validated for operational use."
+}

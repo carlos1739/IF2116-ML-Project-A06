@@ -1,43 +1,52 @@
-# Prediksi Churn Pelanggan Telekomunikasi
+# Analisis Prediksi Churn Pelanggan Telekomunikasi
 
-Proyek ini mengkaji prediksi churn pelanggan telekomunikasi melalui tujuh milestone. Dokumentasi mengikuti urutan pengerjaan: analisis data dan baseline, perbandingan model dan fitur, pengembangan serta evaluasi model, penalaan dan pemilihan model, lalu interpretasi, uji ketahanan, reproduksibilitas, dan finalisasi.
+Repository ini memuat eksperimen Project A06 tentang churn pelanggan Telco. Data yang digunakan berupa satu snapshot; modelnya belum ditujukan untuk menentukan tindakan retensi.
 
-## Dokumentasi per milestone
+| Identitas | Nilai |
+|---|---|
+| Project ID | A06 |
+| Kelas / kelompok | IF-A / Telco |
+| Anggota | CARLOS LEONARDO J. DONGORAN (231111859); YOHANES CORNELIUS WILLFREDI SIMANJUNTAK (231111676); Radhit Maulana (231110680) |
+| Dataset | Telco Customer Churn, 7.043 pelanggan |
+| Repository | https://github.com/carlos1739/analisis_telco |
 
-- [Milestone 1: Analisis Awal dan Baseline Prediksi Churn Telco](README_Milestone1_Analisis_Churn_Telco.md) - pembersihan data, eksplorasi, rekayasa fitur, dan pengujian model awal.
-- [Milestone 2: Eksperimen Model dan Validasi Churn Telco](README_Milestone2_Eksperimen_Model_Churn_Telco.md) - perbandingan model tambahan dengan protokol evaluasi yang konsisten.
-- [Milestone 3: Analisis dan Eksperimen Fitur Churn Telco](README_Milestone3_Analisis_Eksperimen_Fitur_Churn_Telco.md) - pengujian fitur hasil rekayasa dan seleksi fitur.
-- [Milestone 4: Pengembangan Model Churn Telco](README_Milestone4_Pengembangan_Model_Churn_Telco.md) - perbandingan Random Forest dengan HistGradientBoosting yang dituning.
-- [Milestone 5: Evaluasi Lanjutan dan Analisis Diagnostik](README_Milestone5_Evaluasi_Lanjutan_Analisis_Diagnostik.md) - hasil analisis distribusi error, segmen, threshold, kurva diagnostik, learning curve, dan robustness.
-- [Milestone 6: Penalaan Hyperparameter dan Pemilihan Model](README_Milestone6_Tuning_dan_Model_Selection.md) - nested cross-validation, penalaan dua keluarga model, perbandingan kandidat, dan alasan pemilihan model.
-- [Milestone 7: Interpretasi Model dan Finalisasi Proyek](README_Milestone7_Project_Finalization.md) - interpretasi model, analisis kesalahan, uji ketahanan, dan reproduksibilitas.
+## Laporan dan dokumentasi
 
-## Notebook
+- **Laporan final PDF (10-15 halaman):** [`reports/final_report/Final_Project_Report_A06.pdf`](reports/final_report/Final_Project_Report_A06.pdf)
+- Sumber laporan yang dapat diedit: [`reports/final_report/Final_Project_Report_A06.docx`](reports/final_report/Final_Project_Report_A06.docx)
+- Outline presentasi dan latihan defense: [`reports/final_report/Draf_Presentasi_Final.md`](reports/final_report/Draf_Presentasi_Final.md)
+- Ringkasan proyek, problem formulation, dataset, dan referensi: folder [`docs/`](docs/)
+- Notebook sesuai tahap proyek: lihat [`notebooks/`](notebooks/). Notebook 01–04 memetakan M1, 05 memetakan M2, 06 mencakup M3–M4, 07–08 mencakup M6, dan 09 mencakup diagnosis M5 serta evaluasi M7.
 
-Notebook untuk setiap tahap tersedia di folder `notebook/`:
+## Menjalankan eksperimen
 
-- [Milestone 1: Analisis Awal dan Baseline Prediksi Churn Telco](notebook/milestone1_churn_baseline.ipynb)
-- [Milestone 2: Eksperimen Model dan Validasi Churn Telco](notebook/milestone2_model_experiments.ipynb)
-- [Milestone 3: Analisis dan Eksperimen Fitur Churn Telco](notebook/milestone3_feature_experiments.ipynb)
-- [Milestone 4: Pengembangan Model Churn Telco](notebook/milestone4_advanced_model_experiments.ipynb)
-- [Milestone 5: Evaluasi Lanjutan dan Analisis Diagnostik](notebook/milestone5_diagnostic_analysis.ipynb)
-- [Milestone 6: Penalaan Hyperparameter dan Pemilihan Model](notebook/milestone6_hyperparameter_tuning.ipynb)
-- [Milestone 7: Interpretasi Model dan Finalisasi Proyek](notebook/milestone7_project_finalization.ipynb)
+Gunakan Python **3.11.9** dan environment terpisah. Untuk menjalankan notebook 07–09 serta membuat laporan final:
 
-## Hasil per milestone
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+```
 
-Artefak hasil disimpan terpisah agar mudah ditemukan:
+Gunakan [`requirements.txt`](requirements.txt) untuk memasang dependensi proyek. Versi lingkungan yang digunakan pada run milestone terdahulu dicatat di [`reproducibility/environment.txt`](reproducibility/environment.txt); sebagian run historis memakai versi pustaka berbeda. Petunjuk menjalankan notebook ada di [`reproducibility/run_instructions.md`](reproducibility/run_instructions.md). Dataset mentah tersimpan di `data/raw/Churn_Customer_telco.zip` dan dibaca langsung dari arsip. Jika dataset diganti, perbarui hash dan hasil eksperimen yang bergantung padanya.
 
-- [M1 - hasil notebook](results/m1/)
-- [M2 - hasil eksperimen model](results/m2/)
-- [M3 - hasil eksperimen fitur](results/m3/)
-- [M4 - hasil pengembangan model dan laporan](results/m4/)
-- [M5 - hasil diagnostik](results/m5/)
-- [M6 - hasil tuning dan seleksi model](results/m6/)
-- [M7 - interpretasi, error analysis, dan robustness](results/m7/)
+## Navigasi
 
-M1 dan M5 belum mengekspor tabel/konfigurasi sebagai file terpisah; catatan di folder masing-masing mengarahkan ke notebook dan laporan sumber.
+- Notebook per tahap: [`notebooks/`](notebooks/)
+- Hasil eksperimen terverifikasi: [`results/`](results/)
+- Ringkasan eksperimen berdasarkan jenis: [`experiments/`](experiments/)
+- Fungsi untuk preprocessing, pipeline, evaluasi, dan visualisasi: [`src/`](src/)
+- Konfigurasi final serta model hasil refit seluruh data: [`models/`](models/)
+- Konfigurasi, seed, lingkungan, dan petunjuk reproduksi: [`reproducibility/`](reproducibility/)
+- Data dan sumbernya: [`data/README.md`](data/README.md)
 
-## Draf presentasi final
+## Hasil utama dan batas interpretasi
 
-- [Outline presentasi dan catatan defense](Draf_Presentasi_Final.md) - draf editable; PDF dan slide final belum dibuat.
+M6 memilih HistGradientBoosting (`max_iter=150`, `max_leaf_nodes=7`, `learning_rate=0.05`) pada enam dari sepuluh outer fold. Nilai PR-AUC outer CV sebesar `0,6628 ± 0,0204`, berdekatan dengan Random Forest (`0,6614 ± 0,0222`). Hasil M7 bersifat diagnostik dan bukan evaluasi pada data baru. Pipeline di `models/final_model/` dilatih ulang untuk contoh inferensi; pipeline itu belum divalidasi untuk penggunaan operasional.
+
+## Pemetaan terhadap panduan repository
+
+Notebook mengikuti sembilan tahap pada struktur proyek. Hasil dikelompokkan berdasarkan jenis di `results/figures/`, `results/tables/`, `results/evaluation/`, dan `results/error_analysis/`; subfolder M2–M7 menjaga keterkaitan dengan eksperimen asal. Laporan tiap milestone disimpan di `reports/M2/`–`reports/M7/`.
+
+Sebelum mengumpulkan, cocokkan identitas kelompok dan hasil pada PDF dengan dokumen M1–M7. Periksa juga tabel, gambar, dan jumlah halamannya.

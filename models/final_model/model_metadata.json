@@ -1,0 +1,43 @@
+{
+  "project_id": "A06",
+  "model": "HistGradientBoosting",
+  "parameters": {
+    "max_iter": 150,
+    "max_leaf_nodes": 7,
+    "learning_rate": 0.05,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1.0,
+    "random_state": 42
+  },
+  "training_rows": 7043,
+  "features": [
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PhoneService",
+    "MultipleLines",
+    "InternetService",
+    "OnlineSecurity",
+    "OnlineBackup",
+    "DeviceProtection",
+    "TechSupport",
+    "StreamingTV",
+    "StreamingMovies",
+    "Contract",
+    "PaperlessBilling",
+    "PaymentMethod",
+    "MonthlyCharges",
+    "TotalCharges",
+    "TotalServices"
+  ],
+  "training_scope": "Seluruh baris; model dilatih ulang untuk inferensi, bukan evaluasi.",
+  "evaluation_reference": "Evaluasi model memakai nested CV M6; M7 hanya untuk diagnosis.",
+  "dataset_sha256": "82ff113a9c3e57e7293f4712bd4e95b01dc7d08deb4ec05faef8d1e42e83ea9d",
+  "runtime": {
+    "python": "3.11.9",
+    "scikit_learn": "1.9.1"
+  },
+  "artifact": "hgb_churn_pipeline.joblib"
+}

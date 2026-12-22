@@ -1,0 +1,35 @@
+{
+  "project_id": "A06",
+  "dataset": "data/raw/Churn_Customer_telco.zip",
+  "dataset_sha256": "82ff113a9c3e57e7293f4712bd4e95b01dc7d08deb4ec05faef8d1e42e83ea9d",
+  "primary_experiment": "M6 nested repeated stratified CV",
+  "outer_cv": {
+    "method": "RepeatedStratifiedKFold",
+    "n_splits": 5,
+    "n_repeats": 2,
+    "random_state": 42
+  },
+  "inner_cv": {
+    "method": "StratifiedKFold",
+    "n_splits": 3,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "selection_metric": "average_precision",
+  "final_model": {
+    "name": "HistGradientBoosting",
+    "max_iter": 150,
+    "max_leaf_nodes": 7,
+    "learning_rate": 0.05,
+    "min_samples_leaf": 30,
+    "l2_regularization": 1.0,
+    "random_state": 42
+  },
+  "diagnostic_only": {
+    "milestone": 7,
+    "test_size": 0.25,
+    "random_state": 42,
+    "threshold": 0.5,
+    "not_an_independent_holdout": true
+  }
+}

@@ -1,0 +1,28 @@
+Core reference environment recorded for M1-M4:
+Python 3.11.9
+NumPy 1.26.4
+pandas 2.3.3
+scikit-learn 1.7.2
+SciPy 1.17.1
+
+Core reference environment used for M5-M7 results:
+Python 3.11.9
+NumPy 2.4.6
+pandas 3.0.6
+scikit-learn 1.9.1
+SciPy 1.15.2
+Matplotlib 3.11.2
+seaborn 0.13.2
+JupyterLab 4.4.1
+nbconvert 7.16.6
+python-docx 1.2.0
+reportlab 4.5.1
+joblib 1.6.0
+threadpoolctl 3.6.0
+ipykernel 6.29.5
+
+Install the current project dependencies from requirements.txt. The versions
+above record the environments used for the reported milestone runs; they are
+kept as provenance and are not separate install manifests. Some
+visualization/notebook package versions in historical M1-M4 runs were not
+recorded, so those environments are not byte-for-byte locked.
