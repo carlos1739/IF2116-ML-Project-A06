@@ -398,7 +398,7 @@ Jika unduhan diperlukan, koneksi internet harus tersedia. Kesalahan unduhan akan
 ### Struktur repositori
 
 ```text
-IF2116-ML-Project-A01/
+IF2116-ML-Project-A06/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore

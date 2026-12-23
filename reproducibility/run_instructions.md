@@ -9,7 +9,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
-python -m ipykernel install --user --name a06 --display-name "Python 3.11.9 A06"
+python -m ipykernel install --user --name a06-final --display-name "Python 3.11.9 A06 final"
 ```
 
 Versi pustaka yang tercatat untuk run milestone sebelumnya tersedia di `reproducibility/environment.txt`. Beberapa hasil historis dijalankan dengan versi berbeda; memasang dependensi saat ini tidak menjamin reproduksi bit-per-bit atas run tersebut.
@@ -22,7 +22,7 @@ Dari root repository, aktifkan environment lalu jalankan JupyterLab:
 python -m jupyter lab
 ```
 
-Buka notebook bernomor di `notebooks/` dan jalankan sel dari atas ke bawah. Jalankan 07 sebelum 08 karena notebook perbandingan membaca tabel outer-fold yang dihasilkan proses tuning. Notebook 09 menyatukan analisis diagnostik M5 dan evaluasi retrospektif M7; hasil M7 bukan holdout independen.
+Buka notebook bernomor di `notebooks/`, pilih kernel **Python 3.11.9 A06 final**, lalu jalankan sel dari atas ke bawah. Jalankan 07 sebelum 08 karena notebook perbandingan membaca tabel outer-fold yang dihasilkan proses tuning. Notebook 09 menyatukan analisis diagnostik M5 dan evaluasi retrospektif M7; hasil M7 bukan holdout independen.
 
 ## Refit model dan laporan
 
