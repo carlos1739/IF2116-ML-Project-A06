@@ -8,7 +8,7 @@ Repository ini memuat eksperimen Project A06 tentang churn pelanggan Telco. Data
 | Kelas / kelompok | IF-A / Telco |
 | Anggota | CARLOS LEONARDO J. DONGORAN (231111859); YOHANES CORNELIUS WILLFREDI SIMANJUNTAK (231111676); Radhit Maulana (231110680) |
 | Dataset | Telco Customer Churn, 7.043 pelanggan |
-| Repository | https://github.com/carlos1739/analisis_telco |
+| Repository | https://github.com/carlos1739/IF2116-ML-Project-A06 |
 
 ## Laporan dan dokumentasi
 

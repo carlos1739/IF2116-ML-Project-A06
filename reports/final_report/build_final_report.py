@@ -276,7 +276,7 @@ def build_document(figures: dict[str, Path]) -> Path:
         "CARLOS LEONARDO J. DONGORAN (231111859)\n"
         "YOHANES CORNELIUS WILLFREDI SIMANJUNTAK (231111676)\n"
         "Radhit Maulana (231110680)\n\n"
-        "Repository: https://github.com/carlos1739/analisis_telco"
+        "Repository: https://github.com/carlos1739/IF2116-ML-Project-A06"
     )
     summary = document.add_paragraph()
     summary.paragraph_format.space_before = Pt(28)
@@ -585,7 +585,7 @@ def build_document(figures: dict[str, Path]) -> Path:
     # Page 11: reproducibility.
     add_page_title(document, "11. Reproducibility")
     document.add_paragraph(
-        "Repository: https://github.com/carlos1739/analisis_telco. Arsip dataset "
+        "Repository: https://github.com/carlos1739/IF2116-ML-Project-A06. Arsip dataset "
         "dicatat dengan SHA-256 "
         "82ff113a9c3e57e7293f4712bd4e95b01dc7d08deb4ec05faef8d1e42e83ea9d. "
         "Versi rujukan: Python 3.11.9, NumPy 2.4.6, pandas 3.0.6, scikit-learn "
@@ -653,7 +653,7 @@ def build_document(figures: dict[str, Path]) -> Path:
         "scikit-learn. Pipeline and composite estimators. https://scikit-learn.org/stable/modules/compose.html",
         "scikit-learn. Cross-validation. https://scikit-learn.org/stable/modules/cross_validation.html",
         "scikit-learn. Permutation feature importance. https://scikit-learn.org/stable/modules/permutation_importance.html",
-        "Project A06. Repository, notebooks, and experiment artifacts. https://github.com/carlos1739/analisis_telco",
+        "Project A06. Repository, notebooks, and experiment artifacts. https://github.com/carlos1739/IF2116-ML-Project-A06",
     ]
     for reference in references:
         paragraph = document.add_paragraph(style="List Number")

@@ -9,7 +9,7 @@ Laporan ini merangkum eksperimen M1–M6 serta diagnosis tambahan pada M7. Angka
 | Kelas | IF-A |
 | Anggota | CARLOS LEONARDO J. DONGORAN (231111859); YOHANES CORNELIUS WILLFREDI SIMANJUNTAK (231111676); Radhit Maulana (231110680) |
 | Topik | Analisis dan prediksi churn pelanggan telekomunikasi |
-| Repositori | [github.com/carlos1739/analisis_telco](https://github.com/carlos1739/analisis_telco) |
+| Repositori | [github.com/carlos1739/IF2116-ML-Project-A06](https://github.com/carlos1739/IF2116-ML-Project-A06) |
 
 ## 1. Gambaran Proyek
 
@@ -221,7 +221,7 @@ Langkah berikut yang disarankan:
 2. scikit-learn, [Pipeline and composite estimators](https://scikit-learn.org/stable/modules/compose.html).
 3. scikit-learn, [Cross-validation](https://scikit-learn.org/stable/modules/cross_validation.html).
 4. scikit-learn, [Permutation feature importance](https://scikit-learn.org/stable/modules/permutation_importance.html).
-5. Repository eksperimen dan notebook: [carlos1739/analisis_telco](https://github.com/carlos1739/analisis_telco).
+5. Repository eksperimen dan notebook: [carlos1739/IF2116-ML-Project-A06](https://github.com/carlos1739/IF2116-ML-Project-A06).
 
 ## Lampiran: Artefak per Milestone
 

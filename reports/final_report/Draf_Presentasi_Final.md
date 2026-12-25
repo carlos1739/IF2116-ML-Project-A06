@@ -8,7 +8,7 @@ Gunakan susunan ini untuk menyiapkan presentasi dan latihan tanya jawab. Laporan
 **Kelompok:** Telco  
 **Anggota:** CARLOS LEONARDO J. DONGORAN (231111859); YOHANES CORNELIUS WILLFREDI SIMANJUNTAK (231111676); Radhit Maulana (231110680)  
 **Dataset:** Telco Customer Churn
-**Repository:** https://github.com/carlos1739/analisis_telco
+**Repository:** https://github.com/carlos1739/IF2116-ML-Project-A06
 
 ## Susunan presentasi
 

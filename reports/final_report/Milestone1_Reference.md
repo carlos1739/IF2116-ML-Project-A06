@@ -4,7 +4,7 @@
 
 Dokumen ini merangkum pekerjaan **Milestone 1**. Untuk eksperimen model lanjutan, lihat [Milestone 2: Eksperimen Model dan Validasi Churn Telco](../M2/README.md).
 
-[Buka notebook Milestone 1 di Google Colab](https://colab.research.google.com/github/carlos1739/analisis_telco/blob/master/notebooks/04_baseline_model.ipynb)
+[Buka notebook Milestone 1 di Google Colab](https://colab.research.google.com/github/carlos1739/IF2116-ML-Project-A06/blob/master/notebooks/04_baseline_model.ipynb)
 
 ## Daftar Isi
 
@@ -194,7 +194,7 @@ Versi dependensi yang tercatat untuk run M1-M4 dan M5-M7 tersedia di `reproducib
 
 ### 8.1 Sumber dan ukuran data
 
-Dataset yang digunakan adalah **Telco Customer Churn** dari [Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). Arsip dataset yang digunakan dalam proyek tersedia di [repositori proyek](https://github.com/carlos1739/analisis_telco/blob/master/data/raw/Churn_Customer_telco.zip). Unit observasinya adalah satu baris per pelanggan pada satu snapshot; dataset tidak menyediakan deret waktu atau horizon prediksi.
+Dataset yang digunakan adalah **Telco Customer Churn** dari [Kaggle](https://www.kaggle.com/datasets/blastchar/telco-customer-churn). Arsip dataset yang digunakan dalam proyek tersedia di [repositori proyek](https://github.com/carlos1739/IF2116-ML-Project-A06/blob/master/data/raw/Churn_Customer_telco.zip). Unit observasinya adalah satu baris per pelanggan pada satu snapshot; dataset tidak menyediakan deret waktu atau horizon prediksi.
 
 | Properti | Nilai |
 |---|---|
@@ -359,7 +359,7 @@ Test set dari percobaan terdahulu sudah digunakan berulang kali, jadi hasilnya t
 
 ### Opsi A - Google Colab
 
-Buka [notebook Milestone 1 di Google Colab](https://colab.research.google.com/github/carlos1739/analisis_telco/blob/master/notebooks/04_baseline_model.ipynb), lalu jalankan sel dari atas ke bawah. Notebook akan mencoba mengunduh arsip dataset dari repositori jika file belum tersedia, jadi Colab perlu terhubung ke internet.
+Buka [notebook Milestone 1 di Google Colab](https://colab.research.google.com/github/carlos1739/IF2116-ML-Project-A06/blob/master/notebooks/04_baseline_model.ipynb), lalu jalankan sel dari atas ke bawah. Notebook akan mencoba mengunduh arsip dataset dari repositori jika file belum tersedia, jadi Colab perlu terhubung ke internet.
 
 ### Opsi B - Lokal di Windows
 

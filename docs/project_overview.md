@@ -7,7 +7,7 @@
 | Kelas / kelompok | IF-A / Telco |
 | Anggota | CARLOS LEONARDO J. DONGORAN (231111859); YOHANES CORNELIUS WILLFREDI SIMANJUNTAK (231111676); Radhit Maulana (231110680) |
 | Dataset | Telco Customer Churn |
-| Repository | https://github.com/carlos1739/analisis_telco |
+| Repository | https://github.com/carlos1739/IF2116-ML-Project-A06 |
 
 Dalam tujuh milestone, kelompok mengolah data pelanggan, membandingkan beberapa model, lalu menafsirkan hasilnya. Semua eksperimen memakai satu snapshot dataset Telco Customer Churn.
 
