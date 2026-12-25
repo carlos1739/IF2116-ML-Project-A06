@@ -85,9 +85,9 @@ Detail metode dan tabel hasil per fold ada di [notebook M6](../../notebooks/07_h
 
 | Model | PR-AUC | ROC-AUC | Recall pada threshold 0,5 | Waktu fit ulang rata-rata |
 |---|---:|---:|---:|---:|
-| Logistic Regression (baseline) | 0,6559 ± 0,0230 | 0,8449 ± 0,0132 | 0,5521 ± 0,0314 | 0,354 detik |
-| Random Forest | 0,6614 ± 0,0222 | 0,8476 ± 0,0120 | 0,7713 ± 0,0237 | 6,298 detik |
-| HistGradientBoosting | **0,6628 ± 0,0204** | **0,8481 ± 0,0126** | 0,5318 ± 0,0266 | **1,652 detik** |
+| Logistic Regression (baseline) | 0,6559 ± 0,0230 | 0,8449 ± 0,0132 | 0,5521 ± 0,0314 | 0,22 detik |
+| Random Forest | 0,6614 ± 0,0222 | 0,8476 ± 0,0120 | 0,7713 ± 0,0237 | 5,03 detik |
+| HistGradientBoosting | **0,6628 ± 0,0204** | **0,8481 ± 0,0126** | 0,5318 ± 0,0266 | **1,09 detik** |
 
 Di setiap outer fold, M6 memilih kandidat berdasarkan inner CV. HGB terpilih pada 6 dari 10 fold dan RF pada 4 fold, sehingga HGB digunakan sebagai model final untuk analisis M7. Rata-rata PR-AUC kedua model berdekatan; hasil ini tidak membuktikan keunggulan statistik HGB. RF memiliki recall lebih tinggi pada threshold 0,5, jadi pilihan operasional perlu mempertimbangkan biaya false positive dan false negative serta kapasitas tim retensi.
 

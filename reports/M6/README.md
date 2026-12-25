@@ -52,9 +52,9 @@ Skor pada Tabel 2 digunakan untuk memilih konfigurasi pada data pengembangan, bu
 
 | Model | PR-AUC | ROC-AUC | Recall pada threshold 0,5 | Waktu refit rata-rata |
 |---|---:|---:|---:|---:|
-| Logistic Regression (baseline, tanpa tuning) | 0,6559 ± 0,0230 | 0,8449 ± 0,0132 | 0,5521 ± 0,0314 | 0,27 detik |
-| Random Forest (dituning) | 0,6614 ± 0,0222 | 0,8476 ± 0,0120 | 0,7713 ± 0,0237 | 5,11 detik |
-| HistGradientBoosting (dituning) | **0,6628 ± 0,0204** | **0,8481 ± 0,0126** | 0,5318 ± 0,0266 | **1,15 detik** |
+| Logistic Regression (baseline, tanpa tuning) | 0,6559 ± 0,0230 | 0,8449 ± 0,0132 | 0,5521 ± 0,0314 | 0,22 detik |
+| Random Forest (dituning) | 0,6614 ± 0,0222 | 0,8476 ± 0,0120 | 0,7713 ± 0,0237 | 5,03 detik |
+| HistGradientBoosting (dituning) | **0,6628 ± 0,0204** | **0,8481 ± 0,0126** | 0,5318 ± 0,0266 | **1,09 detik** |
 
 **Gambar 1. PR-AUC outer CV dan waktu refit rata-rata.** [Lihat grafik](../../results/figures/m6/perbandingan_model_milestone6.png). Error bar pada PR-AUC menunjukkan simpangan baku antar-fold; grafik waktu menunjukkan bahwa HGB lebih cepat di-refit daripada RF pada run ini.
 
@@ -79,7 +79,7 @@ Pada outer CV, rata-rata PR-AUC HGB sedikit lebih tinggi daripada Random Forest,
 | Performa | PR-AUC outer CV HGB 0,6628 ± 0,0204 | Metrik utama sesuai karena kelas churn lebih sedikit. |
 | Stabilitas seleksi | HGB dipilih pada 6 dari 10 outer fold; SD PR-AUC 0,0204 | HGB paling sering dipilih, tetapi ini tidak menjamin hasil yang sama pada data baru. |
 | Kompleksitas | 150 iterasi dan maksimal 7 leaf nodes | Konfigurasi final dapat diperiksa dan dibandingkan dengan kandidat lain. |
-| Efisiensi | Waktu refit rata-rata 1,15 detik; pencarian rata-rata 33,52 detik | Waktu refit dan pencarian dicatat terpisah. |
+| Efisiensi | Waktu refit rata-rata 1,09 detik; pencarian rata-rata 31,79 detik | Waktu refit dan pencarian dicatat terpisah. |
 | Kesesuaian proyek | Memeringkat risiko churn dengan PR-AUC sebagai metrik utama | Threshold operasional belum ditetapkan karena biaya FP/FN dan kapasitas retensi belum diketahui. |
 | Keterbatasan | Satu snapshot; fold repeated CV saling berkaitan; data sudah digunakan di milestone sebelumnya | Hasil ini bukan holdout independen dan belum membuktikan generalisasi ke periode baru. |
 
