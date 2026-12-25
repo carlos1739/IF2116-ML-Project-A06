@@ -103,9 +103,9 @@ Model final M6 dilatih pada bagian training split M7 (5.282 baris). Bagian test 
 |---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | 0,8001 | 0,6611 | 0,5054 | 0,5728 | 0,8480 | 0,6552 | 1.173 | 121 | 231 | 236 |
 
-**Gambar 1. Matriks kebingungan pada split diagnostik M7.** [Lihat gambar](../../results/figures/m7/m7_confusion_matrix.png). Gambar ini menunjukkan jumlah prediksi benar dan kesalahan pada threshold 0,5.
+**Gambar 4. Matriks kebingungan pada split diagnostik M7.** [Lihat gambar](../../results/figures/m7/m7_confusion_matrix.png). Gambar ini menunjukkan jumlah prediksi benar dan kesalahan pada threshold 0,5.
 
-**Gambar 2. Kurva ROC dan precision-recall pada split diagnostik M7.** [Lihat gambar](../../results/figures/m7/m7_roc_pr_curves.png). Kedua kurva memperlihatkan kinerja model pada berbagai threshold.
+**Gambar 5. Kurva ROC dan precision-recall pada split diagnostik M7.** [Lihat gambar](../../results/figures/m7/m7_roc_pr_curves.png). Kedua kurva memperlihatkan kinerja model pada berbagai threshold.
 
 PR-AUC berada di atas prevalensi churn pada split test (sekitar 0,265), tetapi threshold 0,5 tetap menghasilkan 231 false negative. Ini menunjukkan bahwa kemampuan mengurutkan risiko dan keputusan churn/tidak churn adalah dua hal berbeda.
 
@@ -123,7 +123,7 @@ Pada test diagnostik, M7 mengacak setiap fitur 10 kali dan mengukur perubahan PR
 
 Hasil ini menunjukkan bahwa prediksi model pada split tersebut paling sensitif terhadap pengacakan fitur-fitur tersebut. Ini bukan bukti bahwa fitur menyebabkan churn. Korelasi atau redundansi antarfitur dapat membagi atau menyamarkan kepentingan; permutation importance juga bergantung pada model, metrik, dan data yang digunakan.
 
-**Gambar 3. Permutation importance pada split diagnostik M7.** [Lihat gambar](../../results/figures/m7/m7_permutation_importance.png). Nilai menunjukkan penurunan PR-AUC saat satu fitur diacak; ini bukan bukti sebab-akibat.
+**Gambar 6. Permutation importance pada split diagnostik M7.** [Lihat gambar](../../results/figures/m7/m7_permutation_importance.png). Nilai menunjukkan penurunan PR-AUC saat satu fitur diacak; ini bukan bukti sebab-akibat.
 
 ## 8. Analisis Kesalahan dan Keterbatasan
 

@@ -47,6 +47,9 @@ Hasil eksperimen yang disertakan di folder [`results/tables/m2/`](../../results/
 - [`perbandingan_model_milestone2.csv`](../../results/tables/m2/perbandingan_model_milestone2.csv) - tabel metrik rata-rata dan standar deviasi tiap model.
 - [`konfigurasi_eksperimen.json`](../../results/evaluation/m2/konfigurasi_eksperimen.json) - protokol evaluasi, konfigurasi model, dan parameter tuning terpilih.
 
+**Gambar 15. Perbandingan Recall dan Precision seluruh model pada threshold 0,5.**
+[Lihat gambar](../../results/figures/m2/perbandingan_recall_precision_milestone2.png). Gambar digambar ulang dari [`perbandingan_model_milestone2.csv`](../../results/tables/m2/perbandingan_model_milestone2.csv). Model berbobot kelas cenderung memiliki Recall lebih tinggi dan Precision lebih rendah.
+
 Notebook menyimpan atau memperbarui berkas tersebut di `results/tables/m2/`, baik saat dijalankan dari root repository maupun dari folder `notebooks/`. Jika konfigurasi atau versi pustaka berubah, hasilnya dapat berbeda. Saat mengutip angka, gunakan artefak dari run yang sama.
 
 **Status run:** Notebook telah dijalankan ulang dari awal pada Python 3.11.9, NumPy 1.26.4, pandas 2.3.3, SciPy 1.17.1, dan scikit-learn 1.7.2. Versi tersebut dicatat di JSON, dan output notebook menyimpan hasil eksekusi ini. Cocokkan CSV, JSON, dan output notebook dari run yang sama saat mengutip hasil.
