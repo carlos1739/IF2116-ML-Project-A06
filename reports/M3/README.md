@@ -2,6 +2,17 @@
 
 Pada M3, kami menguji apakah rekayasa dan seleksi fitur mengubah hasil Random Forest. Eksperimen dijalankan di [notebook M3](../../notebooks/06_advanced_experiments.ipynb) dan melanjutkan pekerjaan pada [M1](../final_report/Milestone1_Reference.md) serta [M2](../M2/README.md).
 
+## Identitas proyek
+
+| Informasi | Nilai |
+|---|---|
+| Project ID | A06 |
+| Judul | Analisis dan Prediksi Churn Pelanggan Telekomunikasi |
+| Kelas | IF-A |
+| Kelompok | Telco |
+| Anggota | Carlos Leonardo J. Dongoran (231111859); Yohanes Cornelius Willfredi Simanjuntak (231111676); Radhit Maulana (231110680) |
+| Dataset | Telco Customer Churn, 7.043 pelanggan |
+
 ## Tujuan
 
 Kami membandingkan beberapa konfigurasi fitur pada Random Forest. Model, preprocessing, seed, validasi, dan metrik dibuat sama; yang berubah hanya fitur masukan.

@@ -2,6 +2,17 @@
 
 Pada M2, kami menambahkan kandidat model dan membandingkannya dengan hasil M1. Eksperimen ini ada di [05_candidate_models.ipynb](../../notebooks/05_candidate_models.ipynb). Untuk latar belakang, pembersihan data, dan EDA, lihat [laporan M1](../final_report/Milestone1_Reference.md).
 
+## Identitas proyek
+
+| Informasi | Nilai |
+|---|---|
+| Project ID | A06 |
+| Judul | Analisis dan Prediksi Churn Pelanggan Telekomunikasi |
+| Kelas | IF-A |
+| Kelompok | Telco |
+| Anggota | Carlos Leonardo J. Dongoran (231111859); Yohanes Cornelius Willfredi Simanjuntak (231111676); Radhit Maulana (231110680) |
+| Dataset | Telco Customer Churn, 7.043 pelanggan |
+
 ## Tujuan
 
 Kami membandingkan model tambahan dengan baseline dan kandidat M1 menggunakan data, preprocessing, fold, dan metrik yang sama. Tujuannya adalah memperoleh perbandingan yang bisa ditelusuri, bukan menetapkan model untuk produksi.

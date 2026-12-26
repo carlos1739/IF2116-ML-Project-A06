@@ -2,6 +2,17 @@
 
 M5 melihat lebih dekat kesalahan model: segmen mana yang sering luput, bagaimana hasil berubah saat threshold digeser, dan seberapa besar variasi skor pada percobaan tambahan. Angka dan grafik di bawah berasal dari [notebook M5](../../notebooks/09_final_model_evaluation.ipynb).
 
+## Identitas proyek
+
+| Informasi | Nilai |
+|---|---|
+| Project ID | A06 |
+| Judul | Analisis dan Prediksi Churn Pelanggan Telekomunikasi |
+| Kelas | IF-A |
+| Kelompok | Telco |
+| Anggota | Carlos Leonardo J. Dongoran (231111859); Yohanes Cornelius Willfredi Simanjuntak (231111676); Radhit Maulana (231110680) |
+| Dataset | Telco Customer Churn, 7.043 pelanggan |
+
 ## Desain eksperimen
 
 M5 menggunakan dataset yang sama dengan milestone sebelumnya: 7.043 pelanggan dan 21 fitur, termasuk `TenureGroup` serta `TotalServices`. Model yang diuji adalah `HistGradientBoostingClassifier` dengan `max_iter=100`, `max_leaf_nodes=7`, `learning_rate=0.05`, `min_samples_leaf=30`, dan `l2_regularization=1.0`. Pada tahap ini parameter tidak dituning ulang.

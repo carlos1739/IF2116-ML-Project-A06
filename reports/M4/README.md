@@ -2,6 +2,17 @@
 
 Pada M4, kami membandingkan Random Forest dengan HistGradientBoosting yang dituning. Rancangan dan hasil lengkapnya ada di [notebook M4](../../notebooks/06_advanced_experiments.ipynb).
 
+## Identitas proyek
+
+| Informasi | Nilai |
+|---|---|
+| Project ID | A06 |
+| Judul | Analisis dan Prediksi Churn Pelanggan Telekomunikasi |
+| Kelas | IF-A |
+| Kelompok | Telco |
+| Anggota | Carlos Leonardo J. Dongoran (231111859); Yohanes Cornelius Willfredi Simanjuntak (231111676); Radhit Maulana (231110680) |
+| Dataset | Telco Customer Churn, 7.043 pelanggan |
+
 ## Diagnosis model sebelumnya
 
 Di M2, Random Forest memperoleh PR-AUC tertinggi (0,6621), sedangkan LinearSVC balanced memperoleh Recall tertinggi (0,8027). Di M3, penambahan fitur menghasilkan PR-AUC tertinggi secara nominal sebesar 0,6621, tetapi selisih dari fitur asli kecil dan belum menunjukkan peningkatan yang meyakinkan.
